@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 1.1 — The Inquiry into Brahman: Scripture&#x27;s Harmony and the Clear Marks of Brahman — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 1 &middot; Pāda 1</span><span class="bl-mr lang-mr">अध्याय 1 &middot; पाद 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 1.1 — The Inquiry into Brahman: Scripture's Harmony and the Clear Marks of Brahman</span><span class="bl-mr lang-mr">पाद 1.1 — ब्रह्माची जिज्ञासा: श्रुतीची एकवाक्यता आणि ब्रह्माची स्पष्ट लक्षणे</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः · प्रथमः पादः — ब्रह्मजिज्ञासा, समन्वयः, स्पष्टब्रह्मलिङ्गानि च</div>
+<p class="meta"><span class="bl-en lang-en">The catussūtrī opens the śāstra — the inquiry into Brahman, Brahman as the cause of the world's origin, scripture as the sole means of knowing it, and the harmony of all Vedānta texts in that one purport — and the pāda then reads the passages whose marks of Brahman are clear: the Sat that 'saw', the Self consisting of bliss, the one within the sun, Ākāśa, Prāṇa, the Light, and Indra's word to Pratardana · Sūtras 1.1.1–1.1.31 · 11 adhikaraṇas · 31 sūtras · 11 adhikaraṇas</span><span class="bl-mr lang-mr">चतुःसूत्रीने शास्त्राचा आरंभ होतो — ब्रह्मजिज्ञासा, जगाच्या उत्पत्तीचे कारण ब्रह्म, त्याच्या ज्ञानाचे एकमेव साधन शास्त्र, आणि याच तात्पर्यात सर्व वेदान्तवाक्यांची एकवाक्यता — आणि मग हा पाद ब्रह्माची लक्षणे स्पष्ट असलेली वाक्ये वाचतो: 'ईक्षण' करणारे सत्, आनंदमय आत्मा, आदित्यातील पुरुष, आकाश, प्राण, ज्योती आणि इंद्राने प्रतर्दनाला केलेला उपदेश · सूत्रे 1.1.1–1.1.31 · 11 अधिकरणे · 31 सूत्रे · 11 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The śāstra opens with the catussūtrī, the four sūtras on which everything else hangs. The Jijñāsādhikaraṇa (1.1.1) enjoins the inquiry into Brahman for one who has seen the transience of works and their fruits; the Janmādyadhikaraṇa (1.1.2) defines Brahman as that from which the origin, subsistence and dissolution of this world proceed; the Śāstrayonitvādhikaraṇa (1.1.3) establishes scripture as the sole means of knowing such a Brahman; and the Samanvayādhikaraṇa (1.1.4) shows that all the Vedānta texts, read by the rules of exegesis, harmonise (samanvaya) in Brahman as their single purport. Śaṅkara prefaces the whole inquiry with his discussion of superimposition (adhyāsa). The rest of the pāda works through passages whose indicatory marks of Brahman are clear (spaṣṭa-liṅga): the Īkṣatyadhikaraṇa (1.1.5–11), where the Sat that &#x27;saw&#x27; (īkṣateḥ) before creation cannot be the insentient pradhāna of the Sāṅkhyas; the Ānandamayādhikaraṇa (1.1.12–19), where the Self &#x27;consisting of bliss&#x27; is the highest Self, not the embodied soul; the Antarādhikaraṇa (1.1.20–21), the golden person within the sun and within the eye; the Ākāśādhikaraṇa (1.1.22) and the Prāṇādhikaraṇa (1.1.23), each term fixed on Brahman by the mark &#x27;that from which these beings are born&#x27;; the Jyotiścaraṇādhikaraṇa (1.1.24–27), the Light &#x27;whose feet are the three quarters above heaven&#x27;; and the Pratardanādhikaraṇa (1.1.28–31), where Indra&#x27;s &#x27;know me only&#x27; is read as teaching Brahman, because the marks of the Self run through his whole speech.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शास्त्राची सुरुवात चतुःसूत्रीने होते, ज्या चार सूत्रांवर बाकी सर्व अवलंबून आहे. जिज्ञासाधिकरण (1.1.1) कर्मे व त्यांची फळे यांचे अनित्यत्व पाहिलेल्यासाठी ब्रह्मजिज्ञासेचा आदेश देते; जन्माद्यधिकरण (1.1.2) ब्रह्माची व्याख्या करते — ज्याच्यापासून या जगाची उत्पत्ती, स्थिती व लय होतात ते; शास्त्रयोनित्वाधिकरण (1.1.3) अशा ब्रह्माला जाणण्याचे एकमेव साधन श्रुती हेच सिद्ध करते; आणि समन्वयाधिकरण (1.1.4) दाखवते की सर्व वेदान्त-पाठ, मीमांसेच्या नियमांनी वाचले असता, ब्रह्म या एकाच अर्थात समन्वय पावतात. संपूर्ण विचाराच्या आरंभी शंकराचार्य अध्यासाचे विवेचन करतात. पादाचा उर्वरित भाग ब्रह्माची सूचक चिन्हे स्पष्ट (स्पष्ट-लिङ्ग) असलेल्या प्रसंगांतून जातो: ईक्षत्यधिकरण (1.1.5–11), जिथे सृष्टीपूर्वी &#x27;पाहणारा&#x27; (ईक्षतेः) सत् सांख्यांचे अचेतन प्रधान असू शकत नाही; आनंदमयाधिकरण (1.1.12–19), जिथे &#x27;आनंदमय&#x27; आत्मा परमात्मा आहे, देहधारी जीव नव्हे; अंतराधिकरण (1.1.20–21), सूर्याच्या आत व नेत्राच्या आत असलेला सुवर्ण पुरुष; आकाशाधिकरण (1.1.22) व प्राणाधिकरण (1.1.23), &#x27;ज्याच्यापासून ही भूते जन्मतात&#x27; या चिन्हाने दोन्ही शब्द ब्रह्मावरच निश्चित केलेले; ज्योतिश्चरणाधिकरण (1.1.24–27), &#x27;ज्याचे तीन पाद द्युलोकाच्या वर आहेत&#x27; ती ज्योती; आणि प्रतर्दनाधिकरण (1.1.28–31), जिथे इंद्राचे &#x27;मलाच जाण&#x27; हे वचन ब्रह्माचे शिक्षण म्हणून वाचले जाते, कारण त्याच्या संपूर्ण भाषणात आत्म्याची चिन्हे विणलेली आहेत.</p></div>
+<ul class="themes lang-en"><li>The catussūtrī: inquiry (1.1.1), Brahman defined as the world&#x27;s cause (1.1.2), scripture its sole source (1.1.3), and the harmony of all Vedānta texts in Brahman (1.1.4)</li><li>The inquiry begins from superimposition, the confusion of Self and not-Self (1.1.1)</li><li>The Sat that &#x27;saw&#x27; is a conscious cause, not the Sāṅkhya pradhāna (Īkṣatyadhikaraṇa, 1.1.5–11)</li><li>Ānandamaya, the one within the sun, Ākāśa, Prāṇa and the Light are all read as the highest Self by their clear marks (1.1.12–27)</li><li>Indra&#x27;s teaching to Pratardana teaches Brahman, not Indra himself (1.1.28–31)</li></ul><ul class="themes lang-mr"><li>चतुःसूत्री: जिज्ञासा (1.1.1), जगाचे कारण म्हणून व्याख्या केलेले ब्रह्म (1.1.2), श्रुती हे त्याचे एकमेव साधन (1.1.3), आणि ब्रह्मात सर्व वेदान्त-पाठांचा समन्वय (1.1.4)</li><li>विचाराच्या आरंभी अध्यास: आत्मा व अनात्मा यांचा गोंधळ (१.१.१)</li><li>&#x27;पाहणारा&#x27; सत् हे चेतन कारण आहे, सांख्यांचे प्रधान नव्हे (ईक्षत्यधिकरण, 1.1.5–11)</li><li>आनंदमय, सूर्याच्या आतला, आकाश, प्राण व ज्योती हे सर्व त्यांच्या स्पष्ट चिन्हांमुळे परमात्मा म्हणूनच वाचले जातात (1.1.12–27)</li><li>इंद्राचे प्रतर्दनाला शिक्षण ब्रह्माचेच आहे, इंद्राचे स्वतःचे नव्हे (1.1.28–31)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-1.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 31 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 31 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="1" data-max="31"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="1" max="31" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">jijñāsādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.1.1</span><span class="bl-mr lang-mr">· सूत्र 1.1.1</span></span></h3>
+<a class="verse-link" href="sutra-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.1</span><span class="bl-mr lang-mr">सूत्र 1.1.1</span></span>
+  <span><span class="deva verse-first">अथातो ब्रह्मजिज्ञासा</span></span>
+</a><h3 class="adhik-head">janmādyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.1.2</span><span class="bl-mr lang-mr">· सूत्र 1.1.2</span></span></h3>
+<a class="verse-link" href="sutra-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.2</span><span class="bl-mr lang-mr">सूत्र 1.1.2</span></span>
+  <span><span class="deva verse-first">जन्माद्यस्य यतः</span></span>
+</a><h3 class="adhik-head">śāstrayonitvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.1.3</span><span class="bl-mr lang-mr">· सूत्र 1.1.3</span></span></h3>
+<a class="verse-link" href="sutra-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.3</span><span class="bl-mr lang-mr">सूत्र 1.1.3</span></span>
+  <span><span class="deva verse-first">शास्त्रयोनित्वात्</span></span>
+</a><h3 class="adhik-head">samanvayādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.1.4</span><span class="bl-mr lang-mr">· सूत्र 1.1.4</span></span></h3>
+<a class="verse-link" href="sutra-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.4</span><span class="bl-mr lang-mr">सूत्र 1.1.4</span></span>
+  <span><span class="deva verse-first">तत्तु समन्वयात्</span></span>
+</a><h3 class="adhik-head">īkṣatyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.1.5–1.1.11</span><span class="bl-mr lang-mr">· सूत्रे 1.1.5–1.1.11</span></span></h3>
+<a class="verse-link" href="sutra-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.5</span><span class="bl-mr lang-mr">सूत्र 1.1.5</span></span>
+  <span><span class="deva verse-first">ईक्षतेर्नाशब्दम्</span></span>
+</a>
+<a class="verse-link" href="sutra-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.6</span><span class="bl-mr lang-mr">सूत्र 1.1.6</span></span>
+  <span><span class="deva verse-first">गौणश्चेन्नात्मशब्दात्</span></span>
+</a>
+<a class="verse-link" href="sutra-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.7</span><span class="bl-mr lang-mr">सूत्र 1.1.7</span></span>
+  <span><span class="deva verse-first">तन्निष्ठस्य मोक्षोपदेशात्</span></span>
+</a>
+<a class="verse-link" href="sutra-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.8</span><span class="bl-mr lang-mr">सूत्र 1.1.8</span></span>
+  <span><span class="deva verse-first">हेयत्वावचनाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.9</span><span class="bl-mr lang-mr">सूत्र 1.1.9</span></span>
+  <span><span class="deva verse-first">स्वाप्ययात्</span></span>
+</a>
+<a class="verse-link" href="sutra-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.10</span><span class="bl-mr lang-mr">सूत्र 1.1.10</span></span>
+  <span><span class="deva verse-first">गतिसामान्यात्</span></span>
+</a>
+<a class="verse-link" href="sutra-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.11</span><span class="bl-mr lang-mr">सूत्र 1.1.11</span></span>
+  <span><span class="deva verse-first">श्रुतत्वाच्च</span></span>
+</a><h3 class="adhik-head">ānandamayādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.1.12–1.1.19</span><span class="bl-mr lang-mr">· सूत्रे 1.1.12–1.1.19</span></span></h3>
+<a class="verse-link" href="sutra-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.12</span><span class="bl-mr lang-mr">सूत्र 1.1.12</span></span>
+  <span><span class="deva verse-first">आनन्दमयोऽभ्यासात्</span></span>
+</a>
+<a class="verse-link" href="sutra-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.13</span><span class="bl-mr lang-mr">सूत्र 1.1.13</span></span>
+  <span><span class="deva verse-first">विकारशब्दान्नेति चेन्न प्राचुर्यात्</span></span>
+</a>
+<a class="verse-link" href="sutra-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.14</span><span class="bl-mr lang-mr">सूत्र 1.1.14</span></span>
+  <span><span class="deva verse-first">तद्धेतुव्यपदेशाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.15</span><span class="bl-mr lang-mr">सूत्र 1.1.15</span></span>
+  <span><span class="deva verse-first">मान्त्रवर्णिकमेव च गीयते</span></span>
+</a>
+<a class="verse-link" href="sutra-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.16</span><span class="bl-mr lang-mr">सूत्र 1.1.16</span></span>
+  <span><span class="deva verse-first">नेतरोऽनुपपत्तेः</span></span>
+</a>
+<a class="verse-link" href="sutra-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.17</span><span class="bl-mr lang-mr">सूत्र 1.1.17</span></span>
+  <span><span class="deva verse-first">भेदव्यपदेशाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.18</span><span class="bl-mr lang-mr">सूत्र 1.1.18</span></span>
+  <span><span class="deva verse-first">कामाच्च नानुमानापेक्षा</span></span>
+</a>
+<a class="verse-link" href="sutra-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.19</span><span class="bl-mr lang-mr">सूत्र 1.1.19</span></span>
+  <span><span class="deva verse-first">अस्मिन्नस्य च तद्योगं शास्ति</span></span>
+</a><h3 class="adhik-head">antarādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.1.20–1.1.21</span><span class="bl-mr lang-mr">· सूत्रे 1.1.20–1.1.21</span></span></h3>
+<a class="verse-link" href="sutra-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.20</span><span class="bl-mr lang-mr">सूत्र 1.1.20</span></span>
+  <span><span class="deva verse-first">अन्तस्तद्धर्मोपदेशात्</span></span>
+</a>
+<a class="verse-link" href="sutra-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.21</span><span class="bl-mr lang-mr">सूत्र 1.1.21</span></span>
+  <span><span class="deva verse-first">भेदव्यपदेशाच्चान्यः</span></span>
+</a><h3 class="adhik-head">ākāśādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.1.22</span><span class="bl-mr lang-mr">· सूत्र 1.1.22</span></span></h3>
+<a class="verse-link" href="sutra-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.22</span><span class="bl-mr lang-mr">सूत्र 1.1.22</span></span>
+  <span><span class="deva verse-first">आकाशस्तल्लिङ्गात्</span></span>
+</a><h3 class="adhik-head">prāṇādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.1.23</span><span class="bl-mr lang-mr">· सूत्र 1.1.23</span></span></h3>
+<a class="verse-link" href="sutra-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.23</span><span class="bl-mr lang-mr">सूत्र 1.1.23</span></span>
+  <span><span class="deva verse-first">अत एव प्राणः</span></span>
+</a><h3 class="adhik-head">jyotiścaraṇādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.1.24–1.1.27</span><span class="bl-mr lang-mr">· सूत्रे 1.1.24–1.1.27</span></span></h3>
+<a class="verse-link" href="sutra-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.24</span><span class="bl-mr lang-mr">सूत्र 1.1.24</span></span>
+  <span><span class="deva verse-first">ज्योतिश्चरणाभिधानात्</span></span>
+</a>
+<a class="verse-link" href="sutra-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.25</span><span class="bl-mr lang-mr">सूत्र 1.1.25</span></span>
+  <span><span class="deva verse-first">छन्दोऽभिधानान्नेति चेन्न तथा चेतोऽर्पणनिगदात्तथा हि दर्शनम्</span></span>
+</a>
+<a class="verse-link" href="sutra-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.26</span><span class="bl-mr lang-mr">सूत्र 1.1.26</span></span>
+  <span><span class="deva verse-first">भूतादिपादव्यपदेशोपपत्तेश्चैवम्</span></span>
+</a>
+<a class="verse-link" href="sutra-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.27</span><span class="bl-mr lang-mr">सूत्र 1.1.27</span></span>
+  <span><span class="deva verse-first">उपदेशभेदान्नेति चेन्नोभयस्मिन्नप्यविरोधात्</span></span>
+</a><h3 class="adhik-head">pratardanādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.1.28–1.1.31</span><span class="bl-mr lang-mr">· सूत्रे 1.1.28–1.1.31</span></span></h3>
+<a class="verse-link" href="sutra-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.28</span><span class="bl-mr lang-mr">सूत्र 1.1.28</span></span>
+  <span><span class="deva verse-first">प्राणस्तथानुगमात्</span></span>
+</a>
+<a class="verse-link" href="sutra-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.29</span><span class="bl-mr lang-mr">सूत्र 1.1.29</span></span>
+  <span><span class="deva verse-first">न वक्तुरात्मोपदेशादिति चेदध्यात्मसम्बन्धभूमा ह्यस्मिन्</span></span>
+</a>
+<a class="verse-link" href="sutra-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.30</span><span class="bl-mr lang-mr">सूत्र 1.1.30</span></span>
+  <span><span class="deva verse-first">शास्त्रदृष्ट्या तूपदेशो वामदेववत्</span></span>
+</a>
+<a class="verse-link" href="sutra-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.1.31</span><span class="bl-mr lang-mr">सूत्र 1.1.31</span></span>
+  <span><span class="deva verse-first">जीवमुख्यप्राणलिङ्गान्नेति चेन्नोपासात्रैविध्यादाश्रितत्वादिह तद्योगात्</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Brahma Sūtra library</span><span class="bl-mr lang-mr">ब्रह्मसूत्र ग्रंथालय</span></div></a><a class="next" href="../pada-02/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 1.2 — The Less Clear Marks I: The Self in the Heart, the Inner Ruler and the Universal Fire</span><span class="bl-mr lang-mr">पाद 1.2 — अस्पष्ट लक्षणे 1: हृदयातील आत्मा, अंतर्यामी आणि वैश्वानर</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

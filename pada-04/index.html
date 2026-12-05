@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 1.4 — The Sāṅkhya Pradhāna Refused: The Unmanifest, the Bowl, and Brahman as Material Cause — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 1 &middot; Pāda 4</span><span class="bl-mr lang-mr">अध्याय 1 &middot; पाद 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 1.4 — The Sāṅkhya Pradhāna Refused: The Unmanifest, the Bowl, and Brahman as Material Cause</span><span class="bl-mr lang-mr">पाद 1.4 — सांख्यांच्या प्रधानाचे खंडन: अव्यक्त, चमस आणि उपादानकारण ब्रह्म</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः · चतुर्थः पादः — सांख्यप्रधानप्रतिषेधः, प्रकृतित्वं च ब्रह्मणः</div>
+<p class="meta"><span class="bl-en lang-en">The passages the Sāṅkhyas claim for their pradhāna are reclaimed one by one — the 'unmanifest' of the Kaṭha is the body, the Śvetāśvatara's she-goat and bowl belong to other readings, the numbers of the Bṛhadāraṇyaka are the elements — and the pāda ends by establishing Brahman as the material cause (prakṛti) as well as the efficient cause of the world · Sūtras 1.4.1–1.4.28 · 8 adhikaraṇas · 28 sūtras · 8 adhikaraṇas</span><span class="bl-mr lang-mr">सांख्य आपल्या प्रधानासाठी जी वाक्ये पुढे करतात ती एकेक करून परत घेतली जातात — कठातील 'अव्यक्त' म्हणजे शरीर, श्वेताश्वतरातील अजा आणि बृहदारण्यकातील चमस वेगळ्या अर्थाचे, बृहदारण्यकातील संख्या महाभूतांविषयी — आणि शेवटी ब्रह्म हे जगाचे निमित्तकारण तसेच उपादानकारण (प्रकृती) आहे असे सिद्ध केले जाते · सूत्रे 1.4.1–1.4.28 · 8 अधिकरणे · 28 सूत्रे · 8 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The last pāda of the Samanvaya adhyāya is a sustained dispossession of the Sāṅkhya: every passage the rival school cites for its insentient pradhāna is read again and found to teach Brahman. The Ānumānika adhikaraṇa (1.4.1–7) opens on the Kaṭha&#x27;s ladder — senses, mind, intellect, the Great Self, the Unmanifest (avyakta), the Person — and rules that the avyakta there is the body in its subtle state, a thing the Self rides like a chariot, not an inferred pradhāna: the Sāṅkhya&#x27;s categories are not scripture&#x27;s, and what scripture does not teach cannot be smuggled in by inference. The Camasādhikaraṇa (1.4.8–10) reads the Śvetāśvatara&#x27;s bowl with its rim below and opening above as the body, lit by the sun of knowledge. The Saṃkhyopasaṃgraha adhikaraṇa (1.4.11–13) declines to find twenty-five Sāṅkhya principles in the Bṛhadāraṇyaka&#x27;s reckoning of the Self&#x27;s &#x27;numbers&#x27;. The Kāraṇatvādhikaraṇa (1.4.14–15) gathers the creation texts: prior to creation there is only the Self, and the apparent variety of first principles — Sat, Ākāśa, Prāṇa, light, water — is one cause spoken of in sequence. The Bālakyādhikaraṇa (1.4.16–18) takes Ajātaśatru&#x27;s catalogue to Bālāki — the person in the sun, the moon, lightning, ether, and the rest — and shows the teacher correcting each partial deity into Brahman. The Vākyānvayādhikaraṇa (1.4.19–22) reads the Maitreyī dialogue as a single sentence-meaning (vākyānvaya) whose subject from first to last is the Self: &#x27;not for the sake of the husband is the husband dear&#x27;. The pāda closes with the Prakṛtyadhikaraṇa (1.4.23–27): Brahman is not only the world&#x27;s efficient cause, as a potter of clay, but its prakṛti, its material cause — on the strength of the texts&#x27; own promise and example, &#x27;by knowing the one lump of clay, all that is made of clay is known&#x27;. The adhyāya itself then closes with the Sarvavyākhyānādhikaraṇa (1.4.28): &#x27;by this, all stand explained (vyākhyātāḥ)&#x27; — the sūtra&#x27;s last word repeated, as the bhāṣya itself notes, to mark the adhyāya&#x27;s end — a conclusion the second adhyāya will have to defend against every objection reason can raise.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>समन्वय अध्यायाचा शेवटचा पाद म्हणजे सांख्यांचे सातत्याने केलेले विस्थापन: प्रतिस्पर्धी शाळा आपल्या अचेतन प्रधानासाठी उद्धृत करते तो प्रत्येक प्रसंग पुन्हा वाचला जातो आणि तो ब्रह्मच शिकवतो असे आढळते. आनुमानिक अधिकरण (1.4.1–7) कठोपनिषदाच्या शिडीवर उघडते — इंद्रिये, मन, बुद्धी, महात्मा, अव्यक्त, पुरुष — आणि निर्णय देते की तिथले अव्यक्त म्हणजे त्याच्या सूक्ष्म अवस्थेतील देह आहे, आत्मा रथाप्रमाणे ज्यावर स्वार होतो ती वस्तू, अनुमानित प्रधान नव्हे: सांख्यांचे पदार्थ श्रुतीचे नाहीत, आणि श्रुती जे शिकवत नाही ते अनुमानाने आत घुसवता येत नाही. चमसाधिकरण (1.4.8–10) श्वेताश्वतराचे खाली काठ व वर तोंड असलेले पात्र देह म्हणून वाचते, ज्ञानाच्या सूर्याने प्रकाशित. संख्योपसंग्रह अधिकरण (1.4.11–13) बृहदारण्यकाच्या आत्म्याच्या &#x27;संख्यांच्या&#x27; मोजणीत पंचवीस सांख्य तत्त्वे शोधण्यास नकार देते. कारणत्वाधिकरण (1.4.14–15) सृष्टी-पाठ गोळा करते: सृष्टीपूर्वी केवळ आत्मा आहे, आणि पहिल्या तत्त्वांची वरकरणी विविधता — सत्, आकाश, प्राण, ज्योती, जल — म्हणजे क्रमाने बोलले गेलेले एकच कारण आहे. बालाक्यधिकरण (1.4.16–18) अजातशत्रूची बालाकीला दिलेली सूची घेते — सूर्यांतील पुरुष, चंद्र, वीज, आकाश, वगैरे — आणि आचार्य प्रत्येक आंशिक देवतेला ब्रह्मात कसे दुरुस्त करतो ते दाखवते. वाक्यान्वयाधिकरण (1.4.19–22) मैत्रेयी संवाद एकच वाक्यार्थ (वाक्यान्वय) म्हणून वाचते, ज्याचा विषय आरंभापासून शेवटपर्यंत आत्मा आहे: &#x27;पतीसाठी पती प्रिय नसतो&#x27;. पाद प्रकृत्यधिकरणाने (1.4.23–27) संपतो: ब्रह्म हे जगाचे केवळ निमित्तकारण नव्हे, कुंभार मातीचा असतो तसे, तर त्याची प्रकृती, त्याचे उपादानकारणही आहे — पाठांच्या स्वतःच्या प्रतिज्ञा व उदाहरणाच्या बळावर, &#x27;एक मातीचा गोळा जाणल्याने मातीचे बनलेले सर्व कळते&#x27;. मग अध्याय स्वतः सर्वव्याख्यानाधिकरणाने (1.4.28) संपतो: &#x27;याने सर्व व्याख्या केले गेले (व्याख्याताः)&#x27; — सूत्राचा शेवटचा शब्द पुनरुक्त, भाष्य स्वतः नोंदवते तसे, अध्यायाच्या समाप्तीचे चिन्ह म्हणून — असा निष्कर्ष ज्याचा बचाव दुसऱ्या अध्यायाला तर्क उपस्थित करू शकेल त्या प्रत्येक आक्षेपाविरुद्ध करावा लागेल.</p></div>
+<ul class="themes lang-en"><li>The Kaṭha&#x27;s avyakta is the subtle body, not an inferred pradhāna (1.4.1–7)</li><li>The bowl, the she-goat and the Sāṅkhya &#x27;numbers&#x27; in the texts are reclaimed for other readings (1.4.8–13)</li><li>Before creation there is only the Self: the creation texts name one cause in sequence (1.4.14–15)</li><li>Ajātaśatru&#x27;s catalogue and the Maitreyī dialogue both terminate in the Self (1.4.16–22)</li><li>Brahman is the material cause (prakṛti) of the world as well as its maker (1.4.23–27)</li></ul><ul class="themes lang-mr"><li>कठोपनिषदाचे अव्यक्त म्हणजे सूक्ष्म देह आहे, अनुमानित प्रधान नव्हे (1.4.1–7)</li><li>पात्र, अजा आणि पाठांतील सांख्य &#x27;संख्या&#x27; इतर वाचनांसाठी परत मिळवल्या जातात (1.4.8–13)</li><li>सृष्टीपूर्वी केवळ आत्मा आहे: सृष्टी-पाठ एकच कारण क्रमाने सांगतात (1.4.14–15)</li><li>अजातशत्रूची सूची आणि मैत्रेयी संवाद दोन्ही आत्म्यातच संपतात (1.4.16–22)</li><li>ब्रह्म हे जगाचे उपादानकारण (प्रकृती) आहे, तसेच त्याचा कर्ताही (1.4.23–27)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-107.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 28 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 28 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="107" data-max="134"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="107" max="134" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">ānumānikādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.1–1.4.7</span><span class="bl-mr lang-mr">· सूत्रे 1.4.1–1.4.7</span></span></h3>
+<a class="verse-link" href="sutra-107.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.1</span><span class="bl-mr lang-mr">सूत्र 1.4.1</span></span>
+  <span><span class="deva verse-first">आनुमानिकमप्येकेषामिति चेन्न शरीररूपकविन्यस्तगृहीतेर्दर्शयति च</span></span>
+</a>
+<a class="verse-link" href="sutra-108.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.2</span><span class="bl-mr lang-mr">सूत्र 1.4.2</span></span>
+  <span><span class="deva verse-first">सूक्ष्मं तु तदर्हत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-109.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.3</span><span class="bl-mr lang-mr">सूत्र 1.4.3</span></span>
+  <span><span class="deva verse-first">तदधीनत्वादर्थवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-110.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.4</span><span class="bl-mr lang-mr">सूत्र 1.4.4</span></span>
+  <span><span class="deva verse-first">ज्ञेयत्वावचनाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-111.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.5</span><span class="bl-mr lang-mr">सूत्र 1.4.5</span></span>
+  <span><span class="deva verse-first">वदतीति चेन्न प्राज्ञो हि प्रकरणात्</span></span>
+</a>
+<a class="verse-link" href="sutra-112.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.6</span><span class="bl-mr lang-mr">सूत्र 1.4.6</span></span>
+  <span><span class="deva verse-first">त्रयाणामेव चैवमुपन्यासः प्रश्नश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-113.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.7</span><span class="bl-mr lang-mr">सूत्र 1.4.7</span></span>
+  <span><span class="deva verse-first">महद्वच्च</span></span>
+</a><h3 class="adhik-head">camasādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.8–1.4.10</span><span class="bl-mr lang-mr">· सूत्रे 1.4.8–1.4.10</span></span></h3>
+<a class="verse-link" href="sutra-114.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.8</span><span class="bl-mr lang-mr">सूत्र 1.4.8</span></span>
+  <span><span class="deva verse-first">चमसवदविशेषात्</span></span>
+</a>
+<a class="verse-link" href="sutra-115.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.9</span><span class="bl-mr lang-mr">सूत्र 1.4.9</span></span>
+  <span><span class="deva verse-first">ज्योतिरुपक्रमा तु तथा ह्यधीयत एके</span></span>
+</a>
+<a class="verse-link" href="sutra-116.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.10</span><span class="bl-mr lang-mr">सूत्र 1.4.10</span></span>
+  <span><span class="deva verse-first">कल्पनोपदेशाच्च मध्वादिवदविरोधः</span></span>
+</a><h3 class="adhik-head">sāṃkhyopasaṃgrahādikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.11–1.4.13</span><span class="bl-mr lang-mr">· सूत्रे 1.4.11–1.4.13</span></span></h3>
+<a class="verse-link" href="sutra-117.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.11</span><span class="bl-mr lang-mr">सूत्र 1.4.11</span></span>
+  <span><span class="deva verse-first">न संख्योपसंग्रहादपि नानाभावादतिरेकाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-118.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.12</span><span class="bl-mr lang-mr">सूत्र 1.4.12</span></span>
+  <span><span class="deva verse-first">प्राणादयो वाक्यशेषात्</span></span>
+</a>
+<a class="verse-link" href="sutra-119.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.13</span><span class="bl-mr lang-mr">सूत्र 1.4.13</span></span>
+  <span><span class="deva verse-first">ज्योतिषैकेषामसत्यन्ने</span></span>
+</a><h3 class="adhik-head">kāraṇatvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.14–1.4.15</span><span class="bl-mr lang-mr">· सूत्रे 1.4.14–1.4.15</span></span></h3>
+<a class="verse-link" href="sutra-120.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.14</span><span class="bl-mr lang-mr">सूत्र 1.4.14</span></span>
+  <span><span class="deva verse-first">कारणत्वेन चाकाशादिषु यथाव्यपदिष्टोक्तेः</span></span>
+</a>
+<a class="verse-link" href="sutra-121.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.15</span><span class="bl-mr lang-mr">सूत्र 1.4.15</span></span>
+  <span><span class="deva verse-first">समाकर्षात्</span></span>
+</a><h3 class="adhik-head">bālakyādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.16–1.4.18</span><span class="bl-mr lang-mr">· सूत्रे 1.4.16–1.4.18</span></span></h3>
+<a class="verse-link" href="sutra-122.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.16</span><span class="bl-mr lang-mr">सूत्र 1.4.16</span></span>
+  <span><span class="deva verse-first">जगद्वाचित्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-123.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.17</span><span class="bl-mr lang-mr">सूत्र 1.4.17</span></span>
+  <span><span class="deva verse-first">जीवमुख्यप्राणलिङ्गान्नेति चेत्तद्व्याख्यातम्</span></span>
+</a>
+<a class="verse-link" href="sutra-124.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.18</span><span class="bl-mr lang-mr">सूत्र 1.4.18</span></span>
+  <span><span class="deva verse-first">अन्यार्थं तु जैमिनिः प्रश्नव्याख्यानाभ्यामपि चैवमेके</span></span>
+</a><h3 class="adhik-head">vākyānvayādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.19–1.4.22</span><span class="bl-mr lang-mr">· सूत्रे 1.4.19–1.4.22</span></span></h3>
+<a class="verse-link" href="sutra-125.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.19</span><span class="bl-mr lang-mr">सूत्र 1.4.19</span></span>
+  <span><span class="deva verse-first">वाक्यान्वयात्</span></span>
+</a>
+<a class="verse-link" href="sutra-126.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.20</span><span class="bl-mr lang-mr">सूत्र 1.4.20</span></span>
+  <span><span class="deva verse-first">प्रतिज्ञासिद्धेर्लिङ्गमाश्मरथ्यः</span></span>
+</a>
+<a class="verse-link" href="sutra-127.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.21</span><span class="bl-mr lang-mr">सूत्र 1.4.21</span></span>
+  <span><span class="deva verse-first">उत्क्रमिष्यत एवं भावादित्यौडुलोमिः</span></span>
+</a>
+<a class="verse-link" href="sutra-128.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.22</span><span class="bl-mr lang-mr">सूत्र 1.4.22</span></span>
+  <span><span class="deva verse-first">अवस्थितेरिति काशकृत्स्नः</span></span>
+</a><h3 class="adhik-head">prakṛtyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 1.4.23–1.4.27</span><span class="bl-mr lang-mr">· सूत्रे 1.4.23–1.4.27</span></span></h3>
+<a class="verse-link" href="sutra-129.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.23</span><span class="bl-mr lang-mr">सूत्र 1.4.23</span></span>
+  <span><span class="deva verse-first">प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात्</span></span>
+</a>
+<a class="verse-link" href="sutra-130.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.24</span><span class="bl-mr lang-mr">सूत्र 1.4.24</span></span>
+  <span><span class="deva verse-first">अभिध्योपदेशाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-131.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.25</span><span class="bl-mr lang-mr">सूत्र 1.4.25</span></span>
+  <span><span class="deva verse-first">साक्षाच्चोभयाम्नानात्</span></span>
+</a>
+<a class="verse-link" href="sutra-132.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.26</span><span class="bl-mr lang-mr">सूत्र 1.4.26</span></span>
+  <span><span class="deva verse-first">आत्मकृतेः परिणामात्</span></span>
+</a>
+<a class="verse-link" href="sutra-133.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.27</span><span class="bl-mr lang-mr">सूत्र 1.4.27</span></span>
+  <span><span class="deva verse-first">योनिश्च हि गीयते</span></span>
+</a><h3 class="adhik-head">sarvavyākhyānādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 1.4.28</span><span class="bl-mr lang-mr">· सूत्र 1.4.28</span></span></h3>
+<a class="verse-link" href="sutra-134.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 1.4.28</span><span class="bl-mr lang-mr">सूत्र 1.4.28</span></span>
+  <span><span class="deva verse-first">एतेन सर्वे व्याख्याता व्याख्याताः</span></span>
+</a>
+<div class="pagenav"><a href="../pada-03/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous pāda</span><span class="bl-mr lang-mr">← मागील पाद</span></div><div><span class="bl-en lang-en">Pāda 1.3 — The Less Clear Marks II: The Support of Heaven and Earth, the Small Space in the Heart, and Who May Study</span><span class="bl-mr lang-mr">पाद 1.3 — अस्पष्ट लक्षणे 2: द्यु-पृथ्वीचा आधार, हृदयातील दहर आकाश आणि अध्ययनाचा अधिकार</span></div></a><a class="next" href="../pada-05/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 2.1 — Objections from Memory and Reason Answered: Brahman, Though Unlike the World, Is Its Cause</span><span class="bl-mr lang-mr">पाद 2.1 — स्मृती व तर्क यांवरील आक्षेपांची उत्तरे: जगाहून भिन्न असूनही ब्रह्म त्याचे कारण</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

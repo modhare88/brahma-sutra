@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 3.2 — The Three States and the Highest Self: Dream, Deep Sleep, and Brahman Beyond Both Marks — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 3 &middot; Pāda 2</span><span class="bl-mr lang-mr">अध्याय 3 &middot; पाद 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 3.2 — The Three States and the Highest Self: Dream, Deep Sleep, and Brahman Beyond Both Marks</span><span class="bl-mr lang-mr">पाद 3.2 — तीन अवस्था आणि परमात्मा: स्वप्न, सुषुप्ती आणि उभयलक्षणांपलीकडचे ब्रह्म</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः · द्वितीयः पादः — अवस्थात्रयम्, उभयलिङ्गं परं ब्रह्म च</div>
+<p class="meta"><span class="bl-en lang-en">Waking, dream and deep sleep are analysed to isolate the Self that persists through them; Brahman is then shown to bear both marks — with form for meditation, without form in truth — 'not this, not this' is no denial of it, and the fruit of action comes from the Lord, not from the deed itself · Sūtras 3.2.1–3.2.41 · 8 adhikaraṇas · 41 sūtras · 8 adhikaraṇas</span><span class="bl-mr lang-mr">जागृती, स्वप्न आणि सुषुप्ती यांचे विश्लेषण करून त्या सर्वांत टिकणारा आत्मा वेगळा दाखवला आहे; मग ब्रह्म उपासनेसाठी साकार पण तत्त्वतः निराकार आहे, 'नेति नेति' हा त्याचा निषेध नव्हे, आणि कर्माचे फळ कर्मापासून नव्हे तर ईश्वरापासून मिळते, असे सांगितले आहे · सूत्रे 3.2.1–3.2.41 · 8 अधिकरणे · 41 सूत्रे · 8 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Before the meditations can be gathered, the meditator and the object must be known: this pāda analyses the soul&#x27;s three states and then Brahman&#x27;s own nature. The Sandhyādhikaraṇa (3.2.1–6) takes the dream state (sandhya, the &#x27;between&#x27; state): its creations — chariots, lakes, joys that are not there on waking — are the soul&#x27;s own making, a real creation within its sphere, though wrought of the stuff of waking impressions; the dream is neither mere memory nor an outer world, but mere appearance (māyā), for in it the soul&#x27;s true nature lies hidden by the Lord&#x27;s will (parābhidhyāna), as it does through its connection with the body — the concealment from which both bondage and its opposite proceed. The Tadabhāvādhikaraṇa (3.2.7–8) settles deep sleep itself: it is the soul&#x27;s abiding in that (tad-bhāva) — in the veins, in the heart&#x27;s enclosure, and in the Self — merged in the existent, as in the Bṛhadāraṇyaka&#x27;s embrace; and waking is from that Self, not from anywhere else. The Karmānusmṛtiśabdavidhyadhikaraṇa (3.2.9) proves it is the same soul that wakes — because of the continuity of its works, its memory of itself, scripture&#x27;s word, and the injunctions that address it. The Mugdhādhikaraṇa (3.2.10) places the swoon halfway: half like sleep, half like death, the door of both. Then the pāda turns to Brahman itself. The Ubhayaliṅgādhikaraṇa (3.2.11–21), its longest topic, holds the two marks together: Brahman is taught both as having form and as formless, and the formless is the truth of it — as light takes the shape of what it illumines without being shaped, and as the sun&#x27;s reflections tremble without the sun trembling — while the formed aspect serves meditation, lest the texts that teach it be void. The Prakṛtaitāvattvādhikaraṇa (3.2.22–30) guards the negation: &#x27;not this, not this&#x27; (neti neti) denies of Brahman only the two forms, gross and subtle, and denies that Brahman is exhausted by what has been said of it — it is the denial of limitation, not of Brahman, for &#x27;there is nothing else&#x27; after it but the truth of the true. The Parādhikaraṇa (3.2.31–37) names what stands beyond even the individual soul&#x27;s highest reach: the Lord as the bridge (setu) and measure of the worlds, related to the soul as its ruler and its Self. The Phalādhikaraṇa (3.2.38–41) closes the pāda on the giving of fruits: against Jaimini, who assigns the fruit to the deed itself through apūrva, Bādarāyaṇa — and Śaṅkara — give it to the Lord, the only conscious dispenser who can apportion fruits to deeds across lives; dharma is His instrument, not His replacement.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ध्याने गोळा करण्यापूर्वी ध्याता व ध्येय कळले पाहिजेत: हा पाद जीवाच्या तीन अवस्थांचे आणि मग ब्रह्माच्या स्वतःच्या स्वरूपाचे विश्लेषण करतो. संध्याधिकरण (3.2.1–6) स्वप्नावस्था (संध्य, &#x27;मधली&#x27; अवस्था) घेते: तिच्या निर्मिती — रथ, तळी, जागे झाल्यावर नसलेले आनंद — जीवाची स्वतःची निर्मिती आहे, त्याच्या क्षेत्रातील वास्तविक निर्मिती, जरी जागृतीच्या संस्कारांच्या साहित्याने घडवलेली; स्वप्न म्हणजे केवळ स्मृती नव्हे की बाह्य जगही नव्हे, तर केवळ आभास (माया), कारण त्यात जीवाचे खरे स्वरूप प्रभूच्या इच्छेने (पराभिध्यान) लपलेले असते, देहाशी असलेल्या संबंधानेही तसे — ज्या लपण्यातून बंध व त्याच्या उलट दोन्ही पुढे येतात. तदभावाधिकरण (3.2.7–8) गाढ झोप स्वतः निश्चित करते: ती म्हणजे जीवाचे त्यात राहणे (तद्-भाव) — नाड्यांत, हृदयाच्या आवरणात, आणि आत्म्यात — बृहदारण्यकाच्या आलिंगनाप्रमाणे सत्मध्ये विलीन; आणि जागृती त्या आत्म्यातूनच होते, इतर कोठूनही नव्हे. कर्मानुस्मृतिशब्दविध्यधिकरण (3.2.9) सिद्ध करते की जागा होणारा तोच जीव आहे — त्याच्या कर्मांचे सातत्य, स्वतःची स्मृती, श्रुतीचा शब्द, आणि त्याला उद्देशून असलेले आदेश यांमुळे. मुग्धाधिकरण (3.2.10) मूर्च्छा अर्ध्यावर ठेवते: अर्धी झोपेसारखी, अर्धी मृत्यूसारखी, दोन्हींचे दार. मग पाद स्वतः ब्रह्माकडे वळतो. उभयलिंगाधिकरण (3.2.11–21), त्याचा सर्वांत लांब विषय, दोन्ही चिन्हे एकत्र धरते: ब्रह्म सगुण व निर्गुण असे दोन्ही प्रकारे शिकवले जाते, आणि निर्गुण हेच त्याचे सत्य आहे — प्रकाश तो प्रकाशित करतो त्याचा आकार घेतो पण आकार घेत नाही तसे, आणि सूर्याची प्रतिबिंबे कंपतात पण सूर्य कंपत नाही तसे — तर सगुण बाजू ध्यानासाठी असते, ती शिकवणारे पाठ व्यर्थ होऊ नयेत म्हणून. प्रकृतैतावत्त्वाधिकरण (3.2.22–30) नकाराचे रक्षण करते: &#x27;नेति नेति&#x27; ब्रह्माविषयी केवळ दोन रूपांचा, स्थूल व सूक्ष्म, नकार करते, आणि ब्रह्म त्याच्याविषयी जे सांगितले गेले त्यात संपते याचा नकार करते — तो मर्यादेचा नकार आहे, ब्रह्माचा नव्हे, कारण त्यानंतर &#x27;दुसरे काही नाही&#x27;, सत्याचे सत्यच आहे. पराधिकरण (3.2.31–37) जीवाच्या सर्वोच्च पोहोचेच्याही पलीकडे उभे असलेल्याला नाव देते: जगांचा सेतू व माप म्हणून प्रभू, जीवाशी त्याचा शासक व त्याचा आत्मा म्हणून संबंधित. फलाधिकरण (3.2.38–41) पाद फळ देण्यावर संपवते: जैमिनीच्या विरुद्ध, जो फळ अपूर्वाद्वारे स्वतः कर्माला देतो, बादरायण — आणि शंकराचार्य — ते प्रभूला देतात, जन्मांतून कर्मांना फळे वाटू शकणारा एकमेव चेतन वाटपकर्ता; धर्म हे त्याचे साधन आहे, त्याचा पर्याय नव्हे.</p></div>
+<ul class="themes lang-en"><li>Dream is the soul&#x27;s own creation, real in its sphere; in deep sleep the Self lies hidden by the Lord&#x27;s will (3.2.1–8)</li><li>The same soul wakes: proved by works, memory, scripture and injunction (3.2.9–10)</li><li>Brahman bears both marks: formless in truth, formed for meditation (Ubhayaliṅga, 3.2.11–21)</li><li>&#x27;Not this, not this&#x27; denies limitation, not Brahman (3.2.22–30)</li><li>The fruit of deeds is given by the Lord, not by the deed or its apūrva (3.2.38–41)</li></ul><ul class="themes lang-mr"><li>स्वप्न जीवाची स्वतःची निर्मिती आहे, तिच्या क्षेत्रात वास्तविक; गाढ झोपेत आत्मा प्रभूच्या इच्छेने लपलेला असतो (3.2.1–8)</li><li>तोच जीव जागा होतो: कर्मे, स्मृती, श्रुती व आदेश यांनी सिद्ध (3.2.9–10)</li><li>ब्रह्म दोन्ही चिन्हे धारण करते: सत्यतः निर्गुण, ध्यानासाठी सगुण (उभयलिङ्ग, 3.2.11–21)</li><li>&#x27;नेति नेति&#x27; मर्यादेचा नकार करते, ब्रह्माचा नव्हे (3.2.22–30)</li><li>कर्मांचे फळ प्रभू देतो, कर्म वा त्याचे अपूर्व नव्हे (3.2.38–41)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-319.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 41 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 41 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="319" data-max="359"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="319" max="359" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">saṃdhyādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.2.1–3.2.6</span><span class="bl-mr lang-mr">· सूत्रे 3.2.1–3.2.6</span></span></h3>
+<a class="verse-link" href="sutra-319.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.1</span><span class="bl-mr lang-mr">सूत्र 3.2.1</span></span>
+  <span><span class="deva verse-first">संध्ये सृष्टिराह हि</span></span>
+</a>
+<a class="verse-link" href="sutra-320.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.2</span><span class="bl-mr lang-mr">सूत्र 3.2.2</span></span>
+  <span><span class="deva verse-first">निर्मातारं चैके पुत्रादयश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-321.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.3</span><span class="bl-mr lang-mr">सूत्र 3.2.3</span></span>
+  <span><span class="deva verse-first">मायामात्रं तु कार्त्स्न्येनानभिव्यक्तस्वरूपत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-322.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.4</span><span class="bl-mr lang-mr">सूत्र 3.2.4</span></span>
+  <span><span class="deva verse-first">सूचकश्च हि श्रुतेराचक्षते च तद्विदः</span></span>
+</a>
+<a class="verse-link" href="sutra-323.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.5</span><span class="bl-mr lang-mr">सूत्र 3.2.5</span></span>
+  <span><span class="deva verse-first">पराभिध्यानात्तु तिरोहितं ततो ह्यस्य बन्धविपर्ययौ</span></span>
+</a>
+<a class="verse-link" href="sutra-324.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.6</span><span class="bl-mr lang-mr">सूत्र 3.2.6</span></span>
+  <span><span class="deva verse-first">देहयोगाद्वा सोऽपि</span></span>
+</a><h3 class="adhik-head">tadabhāvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.2.7–3.2.8</span><span class="bl-mr lang-mr">· सूत्रे 3.2.7–3.2.8</span></span></h3>
+<a class="verse-link" href="sutra-325.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.7</span><span class="bl-mr lang-mr">सूत्र 3.2.7</span></span>
+  <span><span class="deva verse-first">तदभावो नाडीषु तच्छ्रुतेरात्मनि च</span></span>
+</a>
+<a class="verse-link" href="sutra-326.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.8</span><span class="bl-mr lang-mr">सूत्र 3.2.8</span></span>
+  <span><span class="deva verse-first">अतः प्रबोधोऽस्मात्</span></span>
+</a><h3 class="adhik-head">karmānusmṛtiśabdavidhyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.2.9</span><span class="bl-mr lang-mr">· सूत्र 3.2.9</span></span></h3>
+<a class="verse-link" href="sutra-327.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.9</span><span class="bl-mr lang-mr">सूत्र 3.2.9</span></span>
+  <span><span class="deva verse-first">स एव तु कर्मानुस्मृतिशब्दविधिभ्यः</span></span>
+</a><h3 class="adhik-head">mugdherdhasaṃpattyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.2.10</span><span class="bl-mr lang-mr">· सूत्र 3.2.10</span></span></h3>
+<a class="verse-link" href="sutra-328.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.10</span><span class="bl-mr lang-mr">सूत्र 3.2.10</span></span>
+  <span><span class="deva verse-first">मुग्धेऽर्धसम्पत्तिः परिशेषात्</span></span>
+</a><h3 class="adhik-head">ubhayaliṅgādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.2.11–3.2.21</span><span class="bl-mr lang-mr">· सूत्रे 3.2.11–3.2.21</span></span></h3>
+<a class="verse-link" href="sutra-329.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.11</span><span class="bl-mr lang-mr">सूत्र 3.2.11</span></span>
+  <span><span class="deva verse-first">न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि</span></span>
+</a>
+<a class="verse-link" href="sutra-330.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.12</span><span class="bl-mr lang-mr">सूत्र 3.2.12</span></span>
+  <span><span class="deva verse-first">न भेदादिति चेन्न प्रत्येकमतद्वचनात्</span></span>
+</a>
+<a class="verse-link" href="sutra-331.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.13</span><span class="bl-mr lang-mr">सूत्र 3.2.13</span></span>
+  <span><span class="deva verse-first">अपि चैवमेके</span></span>
+</a>
+<a class="verse-link" href="sutra-332.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.14</span><span class="bl-mr lang-mr">सूत्र 3.2.14</span></span>
+  <span><span class="deva verse-first">अरूपवदेव हि तत्प्रधानत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-333.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.15</span><span class="bl-mr lang-mr">सूत्र 3.2.15</span></span>
+  <span><span class="deva verse-first">प्रकाशवच्चावैयर्थ्यात्</span></span>
+</a>
+<a class="verse-link" href="sutra-334.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.16</span><span class="bl-mr lang-mr">सूत्र 3.2.16</span></span>
+  <span><span class="deva verse-first">आह च तन्मात्रम्</span></span>
+</a>
+<a class="verse-link" href="sutra-335.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.17</span><span class="bl-mr lang-mr">सूत्र 3.2.17</span></span>
+  <span><span class="deva verse-first">दर्शयति चाथो अपि स्मर्यते</span></span>
+</a>
+<a class="verse-link" href="sutra-336.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.18</span><span class="bl-mr lang-mr">सूत्र 3.2.18</span></span>
+  <span><span class="deva verse-first">अत एव चोपमा सूर्यकादिवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-337.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.19</span><span class="bl-mr lang-mr">सूत्र 3.2.19</span></span>
+  <span><span class="deva verse-first">अम्बुवदग्रहणात्तु न तथात्वम्</span></span>
+</a>
+<a class="verse-link" href="sutra-338.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.20</span><span class="bl-mr lang-mr">सूत्र 3.2.20</span></span>
+  <span><span class="deva verse-first">वृद्धिह्रासभाक्त्वमन्तर्भावादुभयसामञ्जस्यादेवम्</span></span>
+</a>
+<a class="verse-link" href="sutra-339.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.21</span><span class="bl-mr lang-mr">सूत्र 3.2.21</span></span>
+  <span><span class="deva verse-first">दर्शनाच्च</span></span>
+</a><h3 class="adhik-head">prakṛtaitāvattvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.2.22–3.2.30</span><span class="bl-mr lang-mr">· सूत्रे 3.2.22–3.2.30</span></span></h3>
+<a class="verse-link" href="sutra-340.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.22</span><span class="bl-mr lang-mr">सूत्र 3.2.22</span></span>
+  <span><span class="deva verse-first">प्रकृतैतावत्त्वं हि प्रतिषेधति ततो ब्रवीति च भूयः</span></span>
+</a>
+<a class="verse-link" href="sutra-341.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.23</span><span class="bl-mr lang-mr">सूत्र 3.2.23</span></span>
+  <span><span class="deva verse-first">तदव्यक्तमाह हि</span></span>
+</a>
+<a class="verse-link" href="sutra-342.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.24</span><span class="bl-mr lang-mr">सूत्र 3.2.24</span></span>
+  <span><span class="deva verse-first">अपि च संराधने प्रत्यक्षानुमानाभ्याम्</span></span>
+</a>
+<a class="verse-link" href="sutra-343.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.25</span><span class="bl-mr lang-mr">सूत्र 3.2.25</span></span>
+  <span><span class="deva verse-first">प्रकाशादिवच्चावैशेष्यं प्रकाशश्च कर्मण्यभ्यासात्</span></span>
+</a>
+<a class="verse-link" href="sutra-344.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.26</span><span class="bl-mr lang-mr">सूत्र 3.2.26</span></span>
+  <span><span class="deva verse-first">अतोऽनन्तेन तथा हि लिङ्गम्</span></span>
+</a>
+<a class="verse-link" href="sutra-345.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.27</span><span class="bl-mr lang-mr">सूत्र 3.2.27</span></span>
+  <span><span class="deva verse-first">उभयव्यपदेशात्त्वहिकुण्डलवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-346.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.28</span><span class="bl-mr lang-mr">सूत्र 3.2.28</span></span>
+  <span><span class="deva verse-first">प्रकाशाश्रयवद्वा तेजस्त्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-347.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.29</span><span class="bl-mr lang-mr">सूत्र 3.2.29</span></span>
+  <span><span class="deva verse-first">पूर्ववद्वा</span></span>
+</a>
+<a class="verse-link" href="sutra-348.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.30</span><span class="bl-mr lang-mr">सूत्र 3.2.30</span></span>
+  <span><span class="deva verse-first">प्रतिषेधाच्च</span></span>
+</a><h3 class="adhik-head">parādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.2.31–3.2.37</span><span class="bl-mr lang-mr">· सूत्रे 3.2.31–3.2.37</span></span></h3>
+<a class="verse-link" href="sutra-349.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.31</span><span class="bl-mr lang-mr">सूत्र 3.2.31</span></span>
+  <span><span class="deva verse-first">परमतः सेतून्मानसम्बन्धभेदव्यपदेशेभ्यः</span></span>
+</a>
+<a class="verse-link" href="sutra-350.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.32</span><span class="bl-mr lang-mr">सूत्र 3.2.32</span></span>
+  <span><span class="deva verse-first">सामान्यात्तु</span></span>
+</a>
+<a class="verse-link" href="sutra-351.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.33</span><span class="bl-mr lang-mr">सूत्र 3.2.33</span></span>
+  <span><span class="deva verse-first">बुद्ध्यर्थः पादवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-352.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.34</span><span class="bl-mr lang-mr">सूत्र 3.2.34</span></span>
+  <span><span class="deva verse-first">स्थानविशेषात्प्रकाशादिवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-353.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.35</span><span class="bl-mr lang-mr">सूत्र 3.2.35</span></span>
+  <span><span class="deva verse-first">उपपत्तेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-354.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.36</span><span class="bl-mr lang-mr">सूत्र 3.2.36</span></span>
+  <span><span class="deva verse-first">तथान्यप्रतिषेधात्</span></span>
+</a>
+<a class="verse-link" href="sutra-355.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.37</span><span class="bl-mr lang-mr">सूत्र 3.2.37</span></span>
+  <span><span class="deva verse-first">अनेन सर्वगतत्वमायामशब्दादिभ्यः</span></span>
+</a><h3 class="adhik-head">phalādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.2.38–3.2.41</span><span class="bl-mr lang-mr">· सूत्रे 3.2.38–3.2.41</span></span></h3>
+<a class="verse-link" href="sutra-356.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.38</span><span class="bl-mr lang-mr">सूत्र 3.2.38</span></span>
+  <span><span class="deva verse-first">फलमत उपपत्तेः</span></span>
+</a>
+<a class="verse-link" href="sutra-357.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.39</span><span class="bl-mr lang-mr">सूत्र 3.2.39</span></span>
+  <span><span class="deva verse-first">श्रुतत्वाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-358.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.40</span><span class="bl-mr lang-mr">सूत्र 3.2.40</span></span>
+  <span><span class="deva verse-first">धर्मं जैमिनिरत एव</span></span>
+</a>
+<a class="verse-link" href="sutra-359.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.2.41</span><span class="bl-mr lang-mr">सूत्र 3.2.41</span></span>
+  <span><span class="deva verse-first">पूर्वं तु बादरायणो हेतुव्यपदेशात्</span></span>
+</a>
+<div class="pagenav"><a href="../pada-09/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous pāda</span><span class="bl-mr lang-mr">← मागील पाद</span></div><div><span class="bl-en lang-en">Pāda 3.1 — The Soul's Going and Returning: The Remainder of Karma and the Descent into a New Birth</span><span class="bl-mr lang-mr">पाद 3.1 — जीवाचे गमनागमन: कर्मशेष आणि नव्या जन्मात अवतरण</span></div></a><a class="next" href="../pada-11/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 3.3 — Gathering the Meditations: One Knowledge Across the Śākhās, and the Qualities to Be Combined</span><span class="bl-mr lang-mr">पाद 3.3 — उपासनांचा समन्वय: शाखाशाखांतील एकच विद्या आणि गुणांचा उपसंहार</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 4.3 — The Path of the Gods: The Ray-Path, Its Guides, and the World of Brahmā — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 4 &middot; Pāda 3</span><span class="bl-mr lang-mr">अध्याय 4 &middot; पाद 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 4.3 — The Path of the Gods: The Ray-Path, Its Guides, and the World of Brahmā</span><span class="bl-mr lang-mr">पाद 4.3 — देवयान मार्ग: अर्चिरादी वाट, तिचे मार्गदर्शक आणि ब्रह्मलोक</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थोऽध्यायः · तृतीयः पादः — अर्चिरादिमार्गः, आतिवाहिकाश्च</div>
+<p class="meta"><span class="bl-en lang-en">The road out of the body is one road with many names — flame, day, the bright fortnight, the northern course, the year, the sun, the moon, the lightning — conducted by deities who hand the traveller on, and it leads those who meditate on the qualified Brahman to the world of Brahmā, whence there is no return · Sūtras 4.3.1–4.3.16 · 6 adhikaraṇas · 16 sūtras · 6 adhikaraṇas</span><span class="bl-mr lang-mr">देहाबाहेरचा रस्ता एकच, नावे अनेक — ज्योती, दिवस, शुक्लपक्ष, उत्तरायण, वर्ष, सूर्य, चंद्र, वीज — प्रवाशाला पुढे सोपवणाऱ्या देवता त्याला नेतात, आणि सगुण ब्रह्माची उपासना करणाऱ्यांना हा मार्ग ब्रह्मलोकी पोहोचवतो, जेथून परतणे नाही · सूत्रे 4.3.1–4.3.16 · 6 अधिकरणे · 16 सूत्रे · 6 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The departing soul of the meditator travels the path of the gods (devayāna), and this short pāda fixes its route and its destination. The Arcirādyadhikaraṇa (4.3.1) establishes that the several textual itineraries — the Chāndogya&#x27;s flame, day, bright fortnight, northern six months, year, sun, moon and lightning; the Bṛhadāraṇyaka&#x27;s shorter list; the Kauṣītaki&#x27;s road through the worlds of Agni, Vāyu and Varuṇa — describe one and the same path, their stations to be combined, since the traveller and the goal are the same. The Vāyvadhikaraṇa (4.3.2) inserts the wind, from the Kauṣītaki and Bṛhadāraṇyaka, between the year and the sun. The Taḍidadhikaraṇa (4.3.3) sets Varuṇa&#x27;s world above the lightning, where the rain that lightning heralds has its lord. The Ātivāhikādhikaraṇa (4.3.4–6) decides the stations&#x27; nature: flame, day and the rest are not mere landmarks or stages of the road but deities — ātivāhikas, &#x27;conductors&#x27; — appointed persons who receive the traveller and hand him on, as the text&#x27;s own words about the &#x27;person, not human&#x27; who comes at the lightning declare. The Kāryādhikaraṇa (4.3.7–14), the pāda&#x27;s great debate, asks where the path leads: Bādari holds, and Śaṅkara follows him for the meditations in question, that it leads to the effected, qualified Brahmā (kārya-brahman) — Hiraṇyagarbha&#x27;s world — for the highest Brahman, being all-pervading and the Self of the traveller, is not a place to be gone to; Jaimini&#x27;s contrary view, that the texts intend the highest, is recorded and set in its place. Those who reach the effected Brahman are released with him when his world ends — gradual liberation (krama-mukti) — and do not return. The Apratīkālambanādhikaraṇa (4.3.15–16) fixes who travels: the conductors lead on all who meditate on Brahman without a symbol (apratīka) — including the meditations on the qualified Brahman under its own names — but not those whose meditation rests on a mere symbol, a name or an image as its support.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ध्यान करणाऱ्याचा निघणारा जीव देवांच्या मार्गाने (देवयान) प्रवास करतो, आणि हा लहान पाद त्याचा रस्ता व त्याचे गंतव्य निश्चित करतो. अर्चिराद्यधिकरण (4.3.1) सिद्ध करते की अनेक पाठांतील प्रवास-वर्णने — छान्दोग्याची ज्वाला, दिवस, शुक्ल पक्ष, उत्तर सहा महिने, वर्ष, सूर्य, चंद्र व वीज; बृहदारण्यकाची लहान यादी; कौषीतकीचा अग्नी, वायू व वरुण यांच्या लोकांतून जाणारा रस्ता — एकच व तोच मार्ग वर्णन करतात, त्यांची स्थानके एकत्र करावयाची आहेत, कारण प्रवासी व ध्येय तेच आहेत. वाय्वधिकरण (4.3.2) कौषीतकी व बृहदारण्यकावरून, वर्ष व सूर्य यांच्यामध्ये वायू घालते. तडिदधिकरण (4.3.3) वरुणाचा लोक विजेच्या वर ठेवते, जिथे वीज ज्याची घोषणा करते त्या पावसाचा प्रभू आहे. आतिवाहिकाधिकरण (4.3.4–6) स्थानकांचे स्वरूप ठरवते: ज्वाला, दिवस वगैरे केवळ खुणा वा रस्त्याचे टप्पे नव्हेत, तर देवता आहेत — आतिवाहिक, &#x27;वाहक&#x27; — नेमलेल्या व्यक्ती ज्या प्रवाशाला स्वीकारतात व पुढे सोपवतात, विजेजवळ येणाऱ्या &#x27;अमानव पुरुषाविषयी&#x27; पाठाचे स्वतःचे शब्द जाहीर करतात तसे. कार्याधिकरण (4.3.7–14), पादाची महान चर्चा, विचारते की मार्ग कुठे नेतो: बादरी मानतो, आणि शंकराचार्य प्रश्नातील ध्यानांसाठी त्याचे अनुसरण करतो, की तो कार्य, सगुण ब्रह्माकडे (कार्य-ब्रह्म) नेतो — हिरण्यगर्भाच्या लोकाकडे — कारण सर्वोच्च ब्रह्म, सर्वव्यापी व प्रवाशाचा आत्मा असल्याने, जावयाचे ठिकाण नाही; जैमिनीचे विरुद्ध मत, की पाठांचा हेतू सर्वोच्चच आहे, नोंदवले जाते व त्याच्या जागी ठेवले जाते. कार्य ब्रह्मापर्यंत पोहोचणारे त्याचा लोक संपल्यावर त्याच्यासोबत मुक्त होतात — क्रममुक्ती — आणि परतत नाहीत. अप्रतीकालंबनाधिकरण (4.3.15–16) कोण प्रवास करतो ते निश्चित करते: वाहक प्रतीकाविना (अप्रतीक) ब्रह्माचे ध्यान करणाऱ्या सर्वांना पुढे नेतात — सगुण ब्रह्मावरील त्याच्या स्वतःच्या नावांखालील ध्यानांसह — पण ज्यांचे ध्यान केवळ प्रतीकावर, नावावर वा प्रतिमेवर आधार म्हणून अवलंबून आहे त्यांना नव्हे.</p></div>
+<ul class="themes lang-en"><li>The texts&#x27; several itineraries are one path, its stations combined (4.3.1–3)</li><li>Flame, day and the rest are conducting deities, not landmarks (Ātivāhika, 4.3.4–6)</li><li>The path leads to the effected Brahmā, Hiraṇyagarbha — the highest is not a place to go to (Kārya, 4.3.7–14)</li><li>Thence release is gradual (krama-mukti) and without return</li><li>Only symbol-less meditations travel the path; symbol-bound ones do not (4.3.15–16)</li></ul><ul class="themes lang-mr"><li>पाठांच्या अनेक प्रवास-वर्णनांचा एकच मार्ग आहे, त्याची स्थानके एकत्र केलेली (4.3.1–3)</li><li>ज्वाला, दिवस वगैरे वाहक देवता आहेत, खुणा नव्हेत (आतिवाहिक, 4.3.4–6)</li><li>मार्ग कार्य ब्रह्माकडे, हिरण्यगर्भाकडे नेतो — सर्वोच्च हे जावयाचे ठिकाण नाही (कार्य, 4.3.7–14)</li><li>तिथून मुक्ती क्रमाने (क्रममुक्ती) होते आणि परतणे नाही</li><li>केवळ प्रतीक-रहित ध्याने मार्गाने प्रवास करतात; प्रतीक-बद्ध करतात नाहीत (4.3.15–16)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-518.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 16 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 16 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="518" data-max="533"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="518" max="533" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">arcirādyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 4.3.1</span><span class="bl-mr lang-mr">· सूत्र 4.3.1</span></span></h3>
+<a class="verse-link" href="sutra-518.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.1</span><span class="bl-mr lang-mr">सूत्र 4.3.1</span></span>
+  <span><span class="deva verse-first">अर्चिरादिना तत्प्रथितेः</span></span>
+</a><h3 class="adhik-head">vāyvadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 4.3.2</span><span class="bl-mr lang-mr">· सूत्र 4.3.2</span></span></h3>
+<a class="verse-link" href="sutra-519.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.2</span><span class="bl-mr lang-mr">सूत्र 4.3.2</span></span>
+  <span><span class="deva verse-first">वायुमब्दादविशेषविशेषाभ्याम्</span></span>
+</a><h3 class="adhik-head">taḍidadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 4.3.3</span><span class="bl-mr lang-mr">· सूत्र 4.3.3</span></span></h3>
+<a class="verse-link" href="sutra-520.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.3</span><span class="bl-mr lang-mr">सूत्र 4.3.3</span></span>
+  <span><span class="deva verse-first">तडितोऽधि वरुणः सम्बन्धात्</span></span>
+</a><h3 class="adhik-head">ātivāhikādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 4.3.4–4.3.6</span><span class="bl-mr lang-mr">· सूत्रे 4.3.4–4.3.6</span></span></h3>
+<a class="verse-link" href="sutra-521.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.4</span><span class="bl-mr lang-mr">सूत्र 4.3.4</span></span>
+  <span><span class="deva verse-first">आतिवाहिकास्तल्लिङ्गात्</span></span>
+</a>
+<a class="verse-link" href="sutra-522.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.5</span><span class="bl-mr lang-mr">सूत्र 4.3.5</span></span>
+  <span><span class="deva verse-first">उभयव्यामोहात्तत्सिद्धेः</span></span>
+</a>
+<a class="verse-link" href="sutra-523.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.6</span><span class="bl-mr lang-mr">सूत्र 4.3.6</span></span>
+  <span><span class="deva verse-first">वैद्युतेनैव ततस्तच्छ्रुतेः</span></span>
+</a><h3 class="adhik-head">kāryādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 4.3.7–4.3.14</span><span class="bl-mr lang-mr">· सूत्रे 4.3.7–4.3.14</span></span></h3>
+<a class="verse-link" href="sutra-524.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.7</span><span class="bl-mr lang-mr">सूत्र 4.3.7</span></span>
+  <span><span class="deva verse-first">कार्यं बादरिरस्य गत्युपपत्तेः</span></span>
+</a>
+<a class="verse-link" href="sutra-525.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.8</span><span class="bl-mr lang-mr">सूत्र 4.3.8</span></span>
+  <span><span class="deva verse-first">विशेषितत्वाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-526.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.9</span><span class="bl-mr lang-mr">सूत्र 4.3.9</span></span>
+  <span><span class="deva verse-first">सामीप्यात्तु तद्व्यपदेशः</span></span>
+</a>
+<a class="verse-link" href="sutra-527.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.10</span><span class="bl-mr lang-mr">सूत्र 4.3.10</span></span>
+  <span><span class="deva verse-first">कार्यात्यये तदध्यक्षेण सहातः परमभिधानात्</span></span>
+</a>
+<a class="verse-link" href="sutra-528.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.11</span><span class="bl-mr lang-mr">सूत्र 4.3.11</span></span>
+  <span><span class="deva verse-first">स्मृतेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-529.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.12</span><span class="bl-mr lang-mr">सूत्र 4.3.12</span></span>
+  <span><span class="deva verse-first">परं जैमिनिर्मुख्यत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-530.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.13</span><span class="bl-mr lang-mr">सूत्र 4.3.13</span></span>
+  <span><span class="deva verse-first">दर्शनाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-531.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.14</span><span class="bl-mr lang-mr">सूत्र 4.3.14</span></span>
+  <span><span class="deva verse-first">न च कार्ये प्रतिपत्त्यभिसंधिः</span></span>
+</a><h3 class="adhik-head">apratīkālambanādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 4.3.15–4.3.16</span><span class="bl-mr lang-mr">· सूत्रे 4.3.15–4.3.16</span></span></h3>
+<a class="verse-link" href="sutra-532.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.15</span><span class="bl-mr lang-mr">सूत्र 4.3.15</span></span>
+  <span><span class="deva verse-first">अप्रतीकालम्बनान्नयतीति बादरायण उभयथादोषात्तत्क्रतुश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-533.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 4.3.16</span><span class="bl-mr lang-mr">सूत्र 4.3.16</span></span>
+  <span><span class="deva verse-first">विशेषं च दर्शयति</span></span>
+</a>
+<div class="pagenav"><a href="../pada-14/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous pāda</span><span class="bl-mr lang-mr">← मागील पाद</span></div><div><span class="bl-en lang-en">Pāda 4.2 — The Departure: How the Knower's Faculties Gather, Withdraw, and Leave by the Hundred-and-First Artery</span><span class="bl-mr lang-mr">पाद 4.2 — उत्क्रांती: ज्ञात्याच्या शक्ती कशा एकवटतात आणि एकशे-एकाव्या नाडीतून बाहेर पडतात</span></div></a><a class="next" href="../pada-16/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 4.4 — The Released Soul: Manifest in Its Own Form, and Lord of All but the Government of the World</span><span class="bl-mr lang-mr">पाद 4.4 — मुक्त जीव: स्वरूपात प्रकट, आणि जगद्व्यापार वगळता सर्वाधिपती</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

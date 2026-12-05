@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 2.4 — The Breaths and the Organs: Their Origin, Number and Lord, and the Making of Name-and-Form — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 2 &middot; Pāda 4</span><span class="bl-mr lang-mr">अध्याय 2 &middot; पाद 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 2.4 — The Breaths and the Organs: Their Origin, Number and Lord, and the Making of Name-and-Form</span><span class="bl-mr lang-mr">पाद 2.4 — प्राण आणि इंद्रिये: त्यांची उत्पत्ती, संख्या व अधिष्ठाता, आणि नामरूपाची रचना</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः · चतुर्थः पादः — प्राणेन्द्रियविचारः, संज्ञामूर्तिक्लृप्तिश्च</div>
+<p class="meta"><span class="bl-en lang-en">The prāṇas share the elements' origin and end: they are born of Brahman and are its instruments, eleven in function though scripture sings 'seven', minute yet pervasive in operation, ruled each by its deity under the one Self — and the unfolding of name-and-form is the Lord's work, not the soul's · Sūtras 2.4.1–2.4.22 · 9 adhikaraṇas · 22 sūtras · 9 adhikaraṇas</span><span class="bl-mr lang-mr">प्राणांची उत्पत्ती आणि लय महाभूतांसारखेच: ते ब्रह्मापासून जन्मतात आणि त्याची साधने आहेत; श्रुती 'सात' म्हणत असली तरी कार्याने अकरा, सूक्ष्म असूनही व्यापकपणे कार्य करणारे, एकाच आत्म्याच्या अधीन आपापल्या देवतेने शासित — आणि नामरूपाचा विस्तार हे ईश्वराचे कार्य आहे, जीवाचे नव्हे · सूत्रे 2.4.1–2.4.22 · 9 अधिकरणे · 22 सूत्रे · 9 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The last pāda of the Avirodha adhyāya examines the soul&#x27;s equipment, the prāṇas — breaths, senses and mind together. The Prāṇotpattyadhikaraṇa (2.4.1–4) rules that the prāṇas are originated, like ether and the rest: the texts that call them eternal speak of the time before the elements, and the Muṇḍaka&#x27;s &#x27;from him are born breath, mind, all the senses&#x27; is decisive. The Saptagatyadhikaraṇa (2.4.5–6) reconciles the numbers: scripture&#x27;s &#x27;seven prāṇas&#x27; names the seven openings of the head, but by function the organs are eleven — five of knowledge, five of action, and mind. The Prāṇāṇutvādhikaraṇa (2.4.7) takes their measure: they are subtle and limited, aṇu-like, not all-pervading, though their effects reach the whole body. The Prāṇaśraiṣṭhyādhikaraṇa (2.4.8) confirms the chief breath&#x27;s pre-eminence among them, as in the contest of the senses in the Chāndogya and Bṛhadāraṇyaka. The Vāyukriyādhikaraṇa (2.4.9–12) denies that the chief prāṇa is simply the air element or a single common activity of the organs: it is a distinct function, fivefold as prāṇa, apāna, vyāna, udāna and samāna, sustained by Brahman as the spokes are held by the hub. The Śreṣṭhāṇutvādhikaraṇa (2.4.13) gives the chief breath the same subtle measure. The Jyotirādyadhikaraṇa (2.4.14–16) assigns each organ its presiding deity — fire over speech, and so on — for the organs act under the gods, and the gods under the Self. The Indriyādhikaraṇa (2.4.17–19) distinguishes the eleven organs from the chief breath itself: they are separate principles, the soul&#x27;s instruments, not modes of prāṇa. The pāda and adhyāya close with the Saṃjñāmūrtikḷptyadhikaraṇa (2.4.20–22): the making of name-and-form — the differentiation of the elements by the threefold process (trivṛtkaraṇa) — is the work of the Lord who enters them as the inner Self, not of the individual soul, whose knowledge and power could not compass it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अविरोध अध्यायाचा शेवटचा पाद जीवाच्या साधनांची, प्राणांची — श्वास, इंद्रिये व मन एकत्र — तपासणी करतो. प्राणोत्पत्त्यधिकरण (2.4.1–4) निर्णय देते की प्राण आकाश वगैरेंप्रमाणे उत्पन्न होतात: त्यांना शाश्वत म्हणणारे पाठ भूतांपूर्वीच्या काळाविषयी बोलतात, आणि मुण्डकाचे &#x27;त्याच्यापासून प्राण, मन, सर्व इंद्रिये जन्मतात&#x27; निर्णायक आहे. सप्तगत्यधिकरण (2.4.5–6) संख्या जुळवते: श्रुतीचे &#x27;सात प्राण&#x27; मस्तकाच्या सात छिद्रांना नाव देते, पण कार्याने अवयव अकरा आहेत — पाच ज्ञानेंद्रिये, पाच कर्मेंद्रिये, आणि मन. प्राणाणुत्वाधिकरण (2.4.7) त्यांचे माप घेते: ते सूक्ष्म व मर्यादित आहेत, अणूसारखे, सर्वव्यापी नव्हेत, जरी त्यांचे परिणाम संपूर्ण देहापर्यंत पोहोचतात. प्राणश्रैष्ठ्याधिकरण (2.4.8) छान्दोग्य व बृहदारण्यकातील इंद्रियांच्या स्पर्धेप्रमाणे, मुख्य प्राणाचे त्यांच्यातील श्रेष्ठत्व निश्चित करते. वायुक्रियाधिकरण (2.4.9–12) नाकारते की मुख्य प्राण म्हणजे केवळ वायू-भूत आहे वा अवयवांची एकच सामायिक क्रिया आहे: ती वेगळी क्रिया आहे, प्राण, अपान, व्यान, उदान व समान अशी पाच प्रकारची, आरे नाभीने धरले जातात तशी ब्रह्माने धरलेली. श्रेष्ठाणुत्वाधिकरण (2.4.13) मुख्य प्राणालाही तेच सूक्ष्म माप देते. ज्योतिराद्यधिकरण (2.4.14–16) प्रत्येक अवयवाला त्याची अधिष्ठात्री देवता नेमते — वाणीवर अग्नी, वगैरे — कारण अवयव देवतांच्या अधीन कार्य करतात, आणि देवता आत्म्याच्या अधीन. इंद्रियाधिकरण (2.4.17–19) अकरा अवयव स्वतः मुख्य प्राणाहून वेगळे करते: ती स्वतंत्र तत्त्वे आहेत, जीवाची साधने, प्राणाचे प्रकार नव्हेत. पाद व अध्याय संज्ञामूर्तिक्लृप्त्यधिकरणाने (2.4.20–22) संपतो: नामरूप बनवणे — त्रिवृतीकरणाने भूतांचे विभेदन — ते त्यांच्यात अंतरात्मा म्हणून प्रवेश करणाऱ्या प्रभूचे कार्य आहे, जीवात्म्याचे नव्हे, ज्याचे ज्ञान व शक्ती ते व्यापू शकत नाहीत.</p></div>
+<ul class="themes lang-en"><li>The prāṇas are born of Brahman like the elements; the texts calling them eternal speak of an earlier time (2.4.1–4)</li><li>Seven by the head&#x27;s openings, eleven by function: five of knowledge, five of action, and mind (2.4.5–6)</li><li>Subtle in measure, the chief breath fivefold in function, each organ under its deity (2.4.7–16)</li><li>The organs are the soul&#x27;s instruments, distinct from the chief breath (2.4.17–19)</li><li>Name-and-form is unfolded by the Lord within, not by the individual soul (2.4.20–22)</li></ul><ul class="themes lang-mr"><li>प्राण भूतांप्रमाणे ब्रह्मापासून जन्मतात; त्यांना शाश्वत म्हणणारे पाठ आधीच्या काळाविषयी बोलतात (2.4.1–4)</li><li>मस्तकाच्या छिद्रांनी सात, कार्याने अकरा: पाच ज्ञानेंद्रिये, पाच कर्मेंद्रिये, आणि मन (2.4.5–6)</li><li>मापाने सूक्ष्म, मुख्य प्राण कार्याने पाच प्रकारचा, प्रत्येक अवयव आपल्या देवतेच्या अधीन (2.4.7–16)</li><li>अवयव जीवाची साधने आहेत, मुख्य प्राणाहून वेगळी (2.4.17–19)</li><li>नामरूप आतल्या प्रभूकडून विस्तारले जाते, जीवात्म्याकडून नव्हे (2.4.20–22)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-270.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 22 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 22 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="270" data-max="291"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="270" max="291" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">prāṇotpattyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.4.1–2.4.4</span><span class="bl-mr lang-mr">· सूत्रे 2.4.1–2.4.4</span></span></h3>
+<a class="verse-link" href="sutra-270.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.1</span><span class="bl-mr lang-mr">सूत्र 2.4.1</span></span>
+  <span><span class="deva verse-first">तथा प्राणाः</span></span>
+</a>
+<a class="verse-link" href="sutra-271.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.2</span><span class="bl-mr lang-mr">सूत्र 2.4.2</span></span>
+  <span><span class="deva verse-first">गौण्यसम्भवात्</span></span>
+</a>
+<a class="verse-link" href="sutra-272.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.3</span><span class="bl-mr lang-mr">सूत्र 2.4.3</span></span>
+  <span><span class="deva verse-first">तत्प्राक्श्रुतेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-273.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.4</span><span class="bl-mr lang-mr">सूत्र 2.4.4</span></span>
+  <span><span class="deva verse-first">तत्पूर्वकत्वाद्वाचः</span></span>
+</a><h3 class="adhik-head">saptagatyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.4.5–2.4.6</span><span class="bl-mr lang-mr">· सूत्रे 2.4.5–2.4.6</span></span></h3>
+<a class="verse-link" href="sutra-274.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.5</span><span class="bl-mr lang-mr">सूत्र 2.4.5</span></span>
+  <span><span class="deva verse-first">सप्त गतेर्विशेषितत्वाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-275.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.6</span><span class="bl-mr lang-mr">सूत्र 2.4.6</span></span>
+  <span><span class="deva verse-first">हस्तादयस्तु स्थितेऽतो नैवम्</span></span>
+</a><h3 class="adhik-head">prāṇāṇutvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 2.4.7</span><span class="bl-mr lang-mr">· सूत्र 2.4.7</span></span></h3>
+<a class="verse-link" href="sutra-276.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.7</span><span class="bl-mr lang-mr">सूत्र 2.4.7</span></span>
+  <span><span class="deva verse-first">अणवश्च</span></span>
+</a><h3 class="adhik-head">prāṇaśraiṣṭhyādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 2.4.8</span><span class="bl-mr lang-mr">· सूत्र 2.4.8</span></span></h3>
+<a class="verse-link" href="sutra-277.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.8</span><span class="bl-mr lang-mr">सूत्र 2.4.8</span></span>
+  <span><span class="deva verse-first">श्रेष्ठश्च</span></span>
+</a><h3 class="adhik-head">vāyukriyādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.4.9–2.4.12</span><span class="bl-mr lang-mr">· सूत्रे 2.4.9–2.4.12</span></span></h3>
+<a class="verse-link" href="sutra-278.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.9</span><span class="bl-mr lang-mr">सूत्र 2.4.9</span></span>
+  <span><span class="deva verse-first">न वायुक्रिये पृथगुपदेशात्</span></span>
+</a>
+<a class="verse-link" href="sutra-279.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.10</span><span class="bl-mr lang-mr">सूत्र 2.4.10</span></span>
+  <span><span class="deva verse-first">चक्षुरादिवत्तु तत्सहशिष्ट्यादिभ्यः</span></span>
+</a>
+<a class="verse-link" href="sutra-280.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.11</span><span class="bl-mr lang-mr">सूत्र 2.4.11</span></span>
+  <span><span class="deva verse-first">अकरणत्वाच्च न दोषस्तथा हि दर्शयति</span></span>
+</a>
+<a class="verse-link" href="sutra-281.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.12</span><span class="bl-mr lang-mr">सूत्र 2.4.12</span></span>
+  <span><span class="deva verse-first">पञ्चवृत्तिर्मनोवद्व्यपदिश्यते</span></span>
+</a><h3 class="adhik-head">śreṣṭhāṇutvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 2.4.13</span><span class="bl-mr lang-mr">· सूत्र 2.4.13</span></span></h3>
+<a class="verse-link" href="sutra-282.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.13</span><span class="bl-mr lang-mr">सूत्र 2.4.13</span></span>
+  <span><span class="deva verse-first">अणुश्च</span></span>
+</a><h3 class="adhik-head">jyotirādyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.4.14–2.4.16</span><span class="bl-mr lang-mr">· सूत्रे 2.4.14–2.4.16</span></span></h3>
+<a class="verse-link" href="sutra-283.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.14</span><span class="bl-mr lang-mr">सूत्र 2.4.14</span></span>
+  <span><span class="deva verse-first">ज्योतिराद्यधिष्ठानं तु तदामननात्</span></span>
+</a>
+<a class="verse-link" href="sutra-284.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.15</span><span class="bl-mr lang-mr">सूत्र 2.4.15</span></span>
+  <span><span class="deva verse-first">प्राणवता शब्दात्</span></span>
+</a>
+<a class="verse-link" href="sutra-285.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.16</span><span class="bl-mr lang-mr">सूत्र 2.4.16</span></span>
+  <span><span class="deva verse-first">तस्य च नित्यत्वात्</span></span>
+</a><h3 class="adhik-head">indriyādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.4.17–2.4.19</span><span class="bl-mr lang-mr">· सूत्रे 2.4.17–2.4.19</span></span></h3>
+<a class="verse-link" href="sutra-286.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.17</span><span class="bl-mr lang-mr">सूत्र 2.4.17</span></span>
+  <span><span class="deva verse-first">त इन्द्रियाणि तद्व्यपदेशादन्यत्र श्रेष्ठात्</span></span>
+</a>
+<a class="verse-link" href="sutra-287.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.18</span><span class="bl-mr lang-mr">सूत्र 2.4.18</span></span>
+  <span><span class="deva verse-first">भेदश्रुतेः</span></span>
+</a>
+<a class="verse-link" href="sutra-288.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.19</span><span class="bl-mr lang-mr">सूत्र 2.4.19</span></span>
+  <span><span class="deva verse-first">वैलक्षण्याच्च</span></span>
+</a><h3 class="adhik-head">saṃjñāmūrtikḷptyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.4.20–2.4.22</span><span class="bl-mr lang-mr">· सूत्रे 2.4.20–2.4.22</span></span></h3>
+<a class="verse-link" href="sutra-289.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.20</span><span class="bl-mr lang-mr">सूत्र 2.4.20</span></span>
+  <span><span class="deva verse-first">संज्ञामूर्तिकॢप्तिस्तु त्रिवृत्कुर्वत उपदेशात्</span></span>
+</a>
+<a class="verse-link" href="sutra-290.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.21</span><span class="bl-mr lang-mr">सूत्र 2.4.21</span></span>
+  <span><span class="deva verse-first">मांसादि भौमं यथाशब्दमितरयोश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-291.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.4.22</span><span class="bl-mr lang-mr">सूत्र 2.4.22</span></span>
+  <span><span class="deva verse-first">वैशेष्यात्तु तद्वादस्तद्वादः</span></span>
+</a>
+<div class="pagenav"><a href="../pada-07/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous pāda</span><span class="bl-mr lang-mr">← मागील पाद</span></div><div><span class="bl-en lang-en">Pāda 2.3 — The Elements and the Soul: What Is Born, What Is Eternal, and the Soul as a Part of Brahman</span><span class="bl-mr lang-mr">पाद 2.3 — महाभूते आणि जीव: काय जन्मते, काय नित्य, आणि जीव हा ब्रह्माचा अंश</span></div></a><a class="next" href="../pada-09/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 3.1 — The Soul's Going and Returning: The Remainder of Karma and the Descent into a New Birth</span><span class="bl-mr lang-mr">पाद 3.1 — जीवाचे गमनागमन: कर्मशेष आणि नव्या जन्मात अवतरण</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

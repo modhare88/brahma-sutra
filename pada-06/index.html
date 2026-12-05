@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 2.2 — The Rival Systems Examined: Sāṅkhya, Atoms, the Buddhist Schools, the Jainas, the Pāśupatas and the Pāñcarātra — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 2 &middot; Pāda 2</span><span class="bl-mr lang-mr">अध्याय 2 &middot; पाद 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 2.2 — The Rival Systems Examined: Sāṅkhya, Atoms, the Buddhist Schools, the Jainas, the Pāśupatas and the Pāñcarātra</span><span class="bl-mr lang-mr">पाद 2.2 — प्रतिपक्षी मतांची परीक्षा: सांख्य, परमाणुवाद, बौद्ध संप्रदाय, जैन, पाशुपत आणि पांचरात्र</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः · द्वितीयः पादः — परपक्षनिराकरणम्</div>
+<p class="meta"><span class="bl-en lang-en">The one pāda of the śāstra given wholly to refutation: pradhāna cannot compose a world, atoms cannot begin to combine, the Buddhist aggregates and their momentariness dissolve on examination, the Jaina sevenfold predication contradicts itself, the Pāśupata Lord is a mere overseer, and the Pāñcarātra's emanation of souls contradicts scripture · Sūtras 2.2.1–2.2.45 · 8 adhikaraṇas · 45 sūtras · 8 adhikaraṇas</span><span class="bl-mr lang-mr">शास्त्रातील हा एकच पाद पूर्णपणे खंडनाला वाहिलेला आहे: प्रधान जगाची रचना करू शकत नाही, परमाणू संयोगाचा आरंभ करू शकत नाहीत, बौद्धांचे स्कंधसमुदाय व क्षणिकवाद परीक्षेत टिकत नाहीत, जैनांचा सप्तभंगी नय स्वतःलाच विरोधी ठरतो, पाशुपतांचा ईश्वर केवळ अधिष्ठाता राहतो, आणि पांचरात्रातील जीवांची उत्पत्ती श्रुतीविरुद्ध आहे · सूत्रे 2.2.1–2.2.45 · 8 अधिकरणे · 45 सूत्रे · 8 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the śāstra&#x27;s great refutation pāda: eight topics, each a rival system taken at its strongest and examined. The Racanānupapattyadhikaraṇa (2.2.1–10) dismantles the Sāṅkhya pradhāna: an insentient equilibrium of the three guṇas cannot begin to compose a world ordered for others&#x27; enjoyment — there is no one to stir it, no purpose it can serve, and the analogies of milk flowing for the calf or water for men prove activity only where intelligence is present. The Mahaddīrghādhikaraṇa (2.2.11) catches the Vaiśeṣika categories in passing. The Paramāṇujagadakāraṇatvādhikaraṇa (2.2.12–17) turns to the atomists: atoms endowed with eternal motion or eternal rest can never begin to combine; conjunction between partless atoms is unintelligible; and the unseen principle (adṛṣṭa) that is meant to move them belongs to souls that are not yet embodied. The Samudāyādhikaraṇa (2.2.18–27) examines the Buddhist aggregate theory from both its flanks — the realists&#x27; atoms-and-skandhas and the idealists&#x27; ideas: an aggregate of insentient, momentary parts has no one for whose sake it assembles, and momentariness destroys the memory, recognition and moral continuity the theory itself needs. The Abhāvādhikaraṇa (2.2.28–32) answers the void-school: absolute non-existence cannot be asserted without a cogniser, and the waking world is not annulled by the dream analogy, for waking experience is never sublated within its own order. The Ekasminnasambhavādhikaraṇa (2.2.33–36) shows the Jaina doctrine of the soul coextensive with each body, and its sevenfold predication (saptabhaṅgī), contradicting themselves: a thing cannot in the same respect be and not be. The Patyadhikaraṇa (2.2.37–41) examines the Pāśupata Lord: a God who is only the efficient cause, external to his material, falls into the same partiality and dependence the Vedāntin was charged with, and the system&#x27;s own disciplines contradict the Veda it claims. The pāda ends with the Utpattyasambhavādhikaraṇa (2.2.42–45) on the Pāñcarātra: that the individual soul is produced from Saṃkarṣaṇa is impossible and unscriptural — the soul is unborn — though the system&#x27;s worship of Vāsudeva as the highest Self is, Śaṅkara allows, not itself condemned.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा शास्त्राचा महान खंडन-पाद आहे: आठ विषय, प्रत्येक प्रतिस्पर्धी पद्धत तिच्या सर्वांत बळकट रूपात घेऊन तपासलेली. रचनानुपपत्त्यधिकरण (2.2.1–10) सांख्यांचे प्रधान उद्ध्वस्त करते: तीन गुणांचे अचेतन संतुलन इतरांच्या उपभोगासाठी मांडलेले जग रचायला सुरुवात करू शकत नाही — त्याला कोणी प्रवृत्त करणारा नाही, ते साधू शकेल असा काही हेतू नाही, आणि वासरासाठी वाहणारे दूध वा माणसांसाठी पाणी यांची उदाहरणे केवळ जिथे बुद्धी आहे तिथेच क्रिया सिद्ध करतात. महद्दीर्घाधिकरण (2.2.11) वैशेषिकांचे पदार्थ जाता जाता पकडते. परमाणुजगत्कारणत्वाधिकरण (2.2.12–17) अणुवाद्यांकडे वळते: शाश्वत गती वा शाश्वत विश्रांती असलेले अणू कधीही एकत्र यायला सुरुवात करू शकत नाहीत; निरवयव अणूंमधील संयोग अनाकलनीय आहे; आणि त्यांना चालवण्यासाठी असलेले अदृष्ट तत्त्व अद्याप देह नसलेल्या जीवांचे आहे. समुदायाधिकरण (2.2.18–27) बौद्धांच्या स्कंध-सिद्धान्ताची दोन्ही बाजूंनी तपासणी करते — वास्तववाद्यांचे अणू-व-स्कंध आणि विज्ञानवाद्यांच्या कल्पना: अचेतन, क्षणिक भागांचा समुदाय ज्याच्यासाठी जमेल असा कोणीच नाही, आणि क्षणिकत्व त्या सिद्धान्ताला स्वतःला लागणारी स्मृती, ओळख व नैतिक सातत्य नष्ट करते. अभावाधिकरण (2.2.28–32) शून्यवाद्यांना उत्तर देते: संपूर्ण अभाव ज्ञात्याशिवाय मांडता येत नाही, आणि जागृत जग स्वप्नाच्या उदाहरणाने रद्द होत नाही, कारण जागृत अनुभव त्याच्या स्वतःच्या क्रमात कधीही बाधित होत नाही. एकस्मिन्नसंभवाधिकरण (2.2.33–36) दाखवते की जैनांचा प्रत्येक देहाशी समव्यापी जीवाचा सिद्धान्त, आणि त्यांची सप्तभंगी, स्वतःशीच विरोध करतात: एकच वस्तू एकाच संबंधात असू व नसू शकत नाही. पत्यधिकरण (2.2.37–41) पाशुपतांच्या प्रभूची तपासणी करते: केवळ निमित्तकारण असलेला, आपल्या उपादानाबाहेरचा देव, वेदान्त्यावर आरोप केला गेला त्याच पक्षपात व परावलंबनात पडतो, आणि त्या पद्धतीच्या स्वतःच्या साधना ती दावा करते त्या वेदाशी विरोध करतात. पाद उत्पत्त्यसंभवाधिकरणाने (2.2.42–45) पाञ्चरात्रावर संपतो: जीवात्मा संकर्षणापासून उत्पन्न होतो हे अशक्य व अश्रुत आहे — जीव अजन्मा आहे — मात्र त्या पद्धतीची वासुदेवाची परमात्मा म्हणून उपासना, शंकराचार्य मान्य करतात, स्वतः निषिद्ध नाही.</p></div>
+<ul class="themes lang-en"><li>Pradhāna refuted: the insentient cannot compose a world for another&#x27;s ends (2.2.1–10)</li><li>Atoms cannot begin: no first motion, no conjunction of the partless (2.2.12–17)</li><li>Buddhist aggregates and momentariness dissolve memory, recognition and bond itself (2.2.18–32)</li><li>The Jaina sevenfold predication and the body-sized soul contradict themselves (2.2.33–36)</li><li>A merely efficient-cause God (Pāśupata) and a produced soul (Pāñcarātra) both fail scripture (2.2.37–45)</li></ul><ul class="themes lang-mr"><li>प्रधानाचे खंडन: अचेतन दुसऱ्याच्या हेतूंसाठी जग रचू शकत नाही (2.2.1–10)</li><li>अणू सुरुवात करू शकत नाहीत: पहिली गती नाही, निरवयवांचा संयोग नाही (2.2.12–17)</li><li>बौद्धांचे स्कंध व क्षणिकत्व स्मृती, ओळख व स्वतः बंधही विरघळवतात (2.2.18–32)</li><li>जैनांची सप्तभंगी व देहाएवढा जीव स्वतःशीच विरोध करतात (2.2.33–36)</li><li>केवळ निमित्तकारण असलेला देव (पाशुपत) आणि उत्पन्न झालेला जीव (पाञ्चरात्र) दोन्ही श्रुतीवर अपयशी ठरतात (2.2.37–45)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-172.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 45 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 45 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="172" data-max="216"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="172" max="216" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">racanānupapattyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.1–2.2.10</span><span class="bl-mr lang-mr">· सूत्रे 2.2.1–2.2.10</span></span></h3>
+<a class="verse-link" href="sutra-172.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.1</span><span class="bl-mr lang-mr">सूत्र 2.2.1</span></span>
+  <span><span class="deva verse-first">रचनानुपपत्तेश्च नानुमानम्</span></span>
+</a>
+<a class="verse-link" href="sutra-173.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.2</span><span class="bl-mr lang-mr">सूत्र 2.2.2</span></span>
+  <span><span class="deva verse-first">प्रवृत्तेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-174.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.3</span><span class="bl-mr lang-mr">सूत्र 2.2.3</span></span>
+  <span><span class="deva verse-first">पयोऽम्बुवच्चेत्तत्रापि</span></span>
+</a>
+<a class="verse-link" href="sutra-175.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.4</span><span class="bl-mr lang-mr">सूत्र 2.2.4</span></span>
+  <span><span class="deva verse-first">व्यतिरेकानवस्थितेश्चानपेक्षत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-176.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.5</span><span class="bl-mr lang-mr">सूत्र 2.2.5</span></span>
+  <span><span class="deva verse-first">अन्यत्राभावाच्च न तृणादिवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-177.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.6</span><span class="bl-mr lang-mr">सूत्र 2.2.6</span></span>
+  <span><span class="deva verse-first">अभ्युपगमेऽप्यर्थाभावात्</span></span>
+</a>
+<a class="verse-link" href="sutra-178.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.7</span><span class="bl-mr lang-mr">सूत्र 2.2.7</span></span>
+  <span><span class="deva verse-first">पुरुषाश्मवदिति चेत्तथापि</span></span>
+</a>
+<a class="verse-link" href="sutra-179.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.8</span><span class="bl-mr lang-mr">सूत्र 2.2.8</span></span>
+  <span><span class="deva verse-first">अङ्गित्वानुपपत्तेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-180.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.9</span><span class="bl-mr lang-mr">सूत्र 2.2.9</span></span>
+  <span><span class="deva verse-first">अन्यथानुमितौ च ज्ञशक्तिवियोगात्</span></span>
+</a>
+<a class="verse-link" href="sutra-181.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.10</span><span class="bl-mr lang-mr">सूत्र 2.2.10</span></span>
+  <span><span class="deva verse-first">विप्रतिषेधाच्चासमञ्जसम्</span></span>
+</a><h3 class="adhik-head">mahaddīrghādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 2.2.11</span><span class="bl-mr lang-mr">· सूत्र 2.2.11</span></span></h3>
+<a class="verse-link" href="sutra-182.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.11</span><span class="bl-mr lang-mr">सूत्र 2.2.11</span></span>
+  <span><span class="deva verse-first">महद्दीर्घवद्वा ह्रस्वपरिमण्डलाभ्याम्</span></span>
+</a><h3 class="adhik-head">paramāṇujagadakāraṇatvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.12–2.2.17</span><span class="bl-mr lang-mr">· सूत्रे 2.2.12–2.2.17</span></span></h3>
+<a class="verse-link" href="sutra-183.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.12</span><span class="bl-mr lang-mr">सूत्र 2.2.12</span></span>
+  <span><span class="deva verse-first">उभयथापि न कर्मातस्तदभावः</span></span>
+</a>
+<a class="verse-link" href="sutra-184.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.13</span><span class="bl-mr lang-mr">सूत्र 2.2.13</span></span>
+  <span><span class="deva verse-first">समवायाभ्युपगमाच्च साम्यादनवस्थितेः</span></span>
+</a>
+<a class="verse-link" href="sutra-185.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.14</span><span class="bl-mr lang-mr">सूत्र 2.2.14</span></span>
+  <span><span class="deva verse-first">नित्यमेव च भावात्</span></span>
+</a>
+<a class="verse-link" href="sutra-186.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.15</span><span class="bl-mr lang-mr">सूत्र 2.2.15</span></span>
+  <span><span class="deva verse-first">रूपादिमत्त्वाच्च विपर्ययो दर्शनात्</span></span>
+</a>
+<a class="verse-link" href="sutra-187.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.16</span><span class="bl-mr lang-mr">सूत्र 2.2.16</span></span>
+  <span><span class="deva verse-first">उभयथा च दोषात्</span></span>
+</a>
+<a class="verse-link" href="sutra-188.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.17</span><span class="bl-mr lang-mr">सूत्र 2.2.17</span></span>
+  <span><span class="deva verse-first">अपरिग्रहाच्चात्यन्तमनपेक्षा</span></span>
+</a><h3 class="adhik-head">samudāyādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.18–2.2.27</span><span class="bl-mr lang-mr">· सूत्रे 2.2.18–2.2.27</span></span></h3>
+<a class="verse-link" href="sutra-189.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.18</span><span class="bl-mr lang-mr">सूत्र 2.2.18</span></span>
+  <span><span class="deva verse-first">समुदाय उभयहेतुकेऽपि तदप्राप्तिः</span></span>
+</a>
+<a class="verse-link" href="sutra-190.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.19</span><span class="bl-mr lang-mr">सूत्र 2.2.19</span></span>
+  <span><span class="deva verse-first">इतरेतरप्रत्ययत्वादिति चेन्नोत्पत्तिमात्रनिमित्तत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-191.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.20</span><span class="bl-mr lang-mr">सूत्र 2.2.20</span></span>
+  <span><span class="deva verse-first">उत्तरोत्पादे च पूर्वनिरोधात्</span></span>
+</a>
+<a class="verse-link" href="sutra-192.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.21</span><span class="bl-mr lang-mr">सूत्र 2.2.21</span></span>
+  <span><span class="deva verse-first">असति प्रतिज्ञोपरोधो यौगपद्यमन्यथा</span></span>
+</a>
+<a class="verse-link" href="sutra-193.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.22</span><span class="bl-mr lang-mr">सूत्र 2.2.22</span></span>
+  <span><span class="deva verse-first">प्रतिसंख्याप्रतिसंख्यानिरोधाप्राप्तिरविच्छेदात्</span></span>
+</a>
+<a class="verse-link" href="sutra-194.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.23</span><span class="bl-mr lang-mr">सूत्र 2.2.23</span></span>
+  <span><span class="deva verse-first">उभयथा च दोषात्</span></span>
+</a>
+<a class="verse-link" href="sutra-195.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.24</span><span class="bl-mr lang-mr">सूत्र 2.2.24</span></span>
+  <span><span class="deva verse-first">आकाशे चाविशेषात्</span></span>
+</a>
+<a class="verse-link" href="sutra-196.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.25</span><span class="bl-mr lang-mr">सूत्र 2.2.25</span></span>
+  <span><span class="deva verse-first">अनुस्मृतेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-197.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.26</span><span class="bl-mr lang-mr">सूत्र 2.2.26</span></span>
+  <span><span class="deva verse-first">नासतोऽदृष्टत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-198.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.27</span><span class="bl-mr lang-mr">सूत्र 2.2.27</span></span>
+  <span><span class="deva verse-first">उदासीनानामपि चैवं सिद्धिः</span></span>
+</a><h3 class="adhik-head">abhāvādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.28–2.2.32</span><span class="bl-mr lang-mr">· सूत्रे 2.2.28–2.2.32</span></span></h3>
+<a class="verse-link" href="sutra-199.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.28</span><span class="bl-mr lang-mr">सूत्र 2.2.28</span></span>
+  <span><span class="deva verse-first">नाभाव उपलब्धेः</span></span>
+</a>
+<a class="verse-link" href="sutra-200.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.29</span><span class="bl-mr lang-mr">सूत्र 2.2.29</span></span>
+  <span><span class="deva verse-first">वैधर्म्याच्च न स्वप्नादिवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-201.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.30</span><span class="bl-mr lang-mr">सूत्र 2.2.30</span></span>
+  <span><span class="deva verse-first">न भावोऽनुपलब्धेः</span></span>
+</a>
+<a class="verse-link" href="sutra-202.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.31</span><span class="bl-mr lang-mr">सूत्र 2.2.31</span></span>
+  <span><span class="deva verse-first">क्षणिकत्वाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-203.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.32</span><span class="bl-mr lang-mr">सूत्र 2.2.32</span></span>
+  <span><span class="deva verse-first">सर्वथानुपपत्तेश्च</span></span>
+</a><h3 class="adhik-head">ekasminnasaṃbhavādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.33–2.2.36</span><span class="bl-mr lang-mr">· सूत्रे 2.2.33–2.2.36</span></span></h3>
+<a class="verse-link" href="sutra-204.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.33</span><span class="bl-mr lang-mr">सूत्र 2.2.33</span></span>
+  <span><span class="deva verse-first">नैकस्मिन्नसम्भवात्</span></span>
+</a>
+<a class="verse-link" href="sutra-205.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.34</span><span class="bl-mr lang-mr">सूत्र 2.2.34</span></span>
+  <span><span class="deva verse-first">एवं चात्माकार्त्स्न्यम्</span></span>
+</a>
+<a class="verse-link" href="sutra-206.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.35</span><span class="bl-mr lang-mr">सूत्र 2.2.35</span></span>
+  <span><span class="deva verse-first">न च पर्यायादप्यविरोधो विकारादिभ्यः</span></span>
+</a>
+<a class="verse-link" href="sutra-207.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.36</span><span class="bl-mr lang-mr">सूत्र 2.2.36</span></span>
+  <span><span class="deva verse-first">अन्त्यावस्थितेश्चोभयनित्यत्वादविशेषः</span></span>
+</a><h3 class="adhik-head">patyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.37–2.2.41</span><span class="bl-mr lang-mr">· सूत्रे 2.2.37–2.2.41</span></span></h3>
+<a class="verse-link" href="sutra-208.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.37</span><span class="bl-mr lang-mr">सूत्र 2.2.37</span></span>
+  <span><span class="deva verse-first">पत्युरसामञ्जस्यात्</span></span>
+</a>
+<a class="verse-link" href="sutra-209.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.38</span><span class="bl-mr lang-mr">सूत्र 2.2.38</span></span>
+  <span><span class="deva verse-first">सम्बन्धानुपपत्तेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-210.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.39</span><span class="bl-mr lang-mr">सूत्र 2.2.39</span></span>
+  <span><span class="deva verse-first">अधिष्ठानानुपपत्तेश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-211.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.40</span><span class="bl-mr lang-mr">सूत्र 2.2.40</span></span>
+  <span><span class="deva verse-first">करणवच्चेन्न भोगादिभ्यः</span></span>
+</a>
+<a class="verse-link" href="sutra-212.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.41</span><span class="bl-mr lang-mr">सूत्र 2.2.41</span></span>
+  <span><span class="deva verse-first">अन्तवत्त्वमसर्वज्ञता वा</span></span>
+</a><h3 class="adhik-head">utpattyasaṃbhavādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 2.2.42–2.2.45</span><span class="bl-mr lang-mr">· सूत्रे 2.2.42–2.2.45</span></span></h3>
+<a class="verse-link" href="sutra-213.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.42</span><span class="bl-mr lang-mr">सूत्र 2.2.42</span></span>
+  <span><span class="deva verse-first">उत्पत्त्यसम्भवात्</span></span>
+</a>
+<a class="verse-link" href="sutra-214.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.43</span><span class="bl-mr lang-mr">सूत्र 2.2.43</span></span>
+  <span><span class="deva verse-first">न च कर्तुः करणम्</span></span>
+</a>
+<a class="verse-link" href="sutra-215.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.44</span><span class="bl-mr lang-mr">सूत्र 2.2.44</span></span>
+  <span><span class="deva verse-first">विज्ञानादिभावे वा तदप्रतिषेधः</span></span>
+</a>
+<a class="verse-link" href="sutra-216.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 2.2.45</span><span class="bl-mr lang-mr">सूत्र 2.2.45</span></span>
+  <span><span class="deva verse-first">विप्रतिषेधाच्च</span></span>
+</a>
+<div class="pagenav"><a href="../pada-05/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous pāda</span><span class="bl-mr lang-mr">← मागील पाद</span></div><div><span class="bl-en lang-en">Pāda 2.1 — Objections from Memory and Reason Answered: Brahman, Though Unlike the World, Is Its Cause</span><span class="bl-mr lang-mr">पाद 2.1 — स्मृती व तर्क यांवरील आक्षेपांची उत्तरे: जगाहून भिन्न असूनही ब्रह्म त्याचे कारण</span></div></a><a class="next" href="../pada-07/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 2.3 — The Elements and the Soul: What Is Born, What Is Eternal, and the Soul as a Part of Brahman</span><span class="bl-mr lang-mr">पाद 2.3 — महाभूते आणि जीव: काय जन्मते, काय नित्य, आणि जीव हा ब्रह्माचा अंश</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

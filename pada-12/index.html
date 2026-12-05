@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pāda 3.4 — Knowledge Itself Liberates: Works as Its Servants, the Orders of Life, and the Fruit in This Life and Beyond — Brahma Sūtra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.adhik-head{font-size:1.08rem;color:var(--accent);margin:1.5rem 0 .5rem}
+.adhik-head .rng{color:var(--muted);font-size:.88rem;font-weight:normal}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Brahma Sūtra Study</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Brahma Sūtra</span><span class="bl-mr lang-mr">ब्रह्मसूत्र</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 3 &middot; Pāda 4</span><span class="bl-mr lang-mr">अध्याय 3 &middot; पाद 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Pāda 3.4 — Knowledge Itself Liberates: Works as Its Servants, the Orders of Life, and the Fruit in This Life and Beyond</span><span class="bl-mr lang-mr">पाद 3.4 — ज्ञानानेच मोक्ष: कर्म त्याचे सहायक, आश्रम, आणि इहपरलोकातील फळ</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः · चतुर्थः पादः — पुरुषार्थः केवलाज्ज्ञानात्, कर्माणि च तदङ्गानि</div>
+<p class="meta"><span class="bl-en lang-en">The adhyāya's conclusion: knowledge alone, and not knowledge yoked to works, gives the highest human end; works serve knowledge by purifying the mind; all four orders of life are sanctioned, the renouncer's pre-eminent among them; and the fruit of knowledge comes in this very life when the obstacles are gone · Sūtras 3.4.1–3.4.52 · 17 adhikaraṇas · 52 sūtras · 17 adhikaraṇas</span><span class="bl-mr lang-mr">अध्यायाचा निष्कर्ष: कर्मासह जोडलेले नव्हे, तर केवळ ज्ञानच परम पुरुषार्थ देते; कर्म चित्तशुद्धी करून ज्ञानाला साहाय्य करते; चारही आश्रम शास्त्रसंमत, त्यांत संन्याशाचे श्रेष्ठत्व; आणि अडथळे दूर झाल्यास ज्ञानाचे फळ याच जन्मात मिळते · सूत्रे 3.4.1–3.4.52 · 17 अधिकरणे · 52 सूत्रे · 17 अधिकरणे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Sādhana adhyāya ends by settling what the whole discipline is for. The Puruṣārthādhikaraṇa (3.4.1–17), the longest of the pāda, argues against Jaimini&#x27;s heirs that the highest human end (puruṣārtha) arises from knowledge alone: the texts that seem to bind liberation to works speak of works as knowledge&#x27;s auxiliaries, and &#x27;whatever he does with knowledge, that becomes more powerful&#x27; exalts knowledge, not the deed. The Parāmarśādhikaraṇa (3.4.18–20) then establishes the orders of life from scripture&#x27;s allusions: beside the householder stand the student-for-life, the forest-dweller and the wandering renouncer, each with its own sanction. The Stutimātrādhikaraṇa (3.4.21–22) reads the passages that glorify the knower&#x27;s deeds as praise (stuti) of knowledge, not as injunctions to act; the Pāriplavādhikaraṇa (3.4.23–24) assigns the Upaniṣads&#x27; stories to the recitation at the pāriplava rite only in part, their real purpose being the teaching they carry: the stories stand in one sentence-meaning (ekavākyatā) with the meditation they introduce, commending it and easing its grasp. The Agnīndhanādyadhikaraṇa (3.4.25) sums up the pāda&#x27;s first topic: for this very reason — because knowledge effects man&#x27;s highest purpose — the kindling of the sacrificial fire and the other works enjoined on the orders are not required of the knower. The Sarvāpekṣādhikaraṇa (3.4.26–27) gives works their true office: sacrifices and the rest are required — as the horse is required for the journey — because they purify the mind that knowledge then illumines. The Sarvānnānumatyadhikaraṇa (3.4.28–31) handles the food rules: all food is permitted to the knower only in extremity, when life itself is at stake, as with Uṣasti and the elephants&#x27; leavings. The Āśramakarmādhikaraṇa (3.4.32–35) confirms that the duties of each order are to be performed even by one who seeks knowledge through that order, and the Vidhurādhikaraṇa (3.4.36–39) extends eligibility to those outside the orders — the widowed, the uninitiated by circumstance — through prayer, fasting and the rest, since knowledge has been seen in such as Raikva and Gārgī. The Tadbhūtādhikaraṇa (3.4.40) forbids falling back from the highest order once taken; the Adhikārādhikaraṇa (3.4.41–42) recognises those, like Vāmadeva, whose knowledge ripens from a former life. The Bahiradhikaraṇa (3.4.43) and Svāmyadhikaraṇa (3.4.44–46) settle the performance of the sacrifices — by the renouncer mentally, and the sacrificer&#x27;s own share in the fruit. The Sahakāryantaravidhyadhikaraṇa (3.4.47–49) adds silence (mauna) as a further auxiliary beside childhood-like simplicity and learning; the Anāviṣkārādhikaraṇa (3.4.50) directs the knower not to advertise his knowledge; the Aihikādhikaraṇa (3.4.51) promises the fruit in this very life when no obstacle intervenes; and the Muktiphalādhikaraṇa (3.4.52) closes the adhyāya: the fruit, release itself, is one and the same for all knowers, without degrees.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>साधन अध्याय संपूर्ण शिस्त कशासाठी आहे ते ठरवून संपतो. पुरुषार्थाधिकरण (3.4.1–17), पादाचे सर्वांत लांब, जैमिनीच्या वारसांविरुद्ध युक्तिवाद करते की सर्वोच्च पुरुषार्थ केवळ ज्ञानातूनच उत्पन्न होतो: मोक्षाला कर्मांशी बांधताना दिसणारे पाठ कर्मांना ज्ञानाचे साहाय्यक म्हणून बोलतात, आणि &#x27;तो ज्ञानासह जे करतो, ते अधिक बलवान होते&#x27; हे ज्ञानाचा गौरव करते, कर्माचा नव्हे. परामर्शाधिकरण (3.4.18–20) मग श्रुतीच्या संकेतांवरून जीवनाचे आश्रम सिद्ध करते: गृहस्थाशेजारी आजीवन विद्यार्थी, वानप्रस्थ आणि फिरता संन्यासी उभे राहतात, प्रत्येकाला आपली मान्यता. स्तुतिमात्राधिकरण (3.4.21–22) ज्ञात्याच्या कर्मांचा गौरव करणारे प्रसंग ज्ञानाची स्तुती म्हणून वाचते, कृतीचे आदेश म्हणून नव्हे; पारिप्लवाधिकरण (3.4.23–24) उपनिषदांच्या कथा पारिप्लव विधीतील पठणाला केवळ अंशतः नेमते, त्यांचा खरा हेतू ते वाहत असलेले शिक्षण आहे: कथा त्या सादर करत असलेल्या ध्यानाशी एका वाक्यार्थात (एकवाक्यता) उभ्या आहेत, त्याची प्रशंसा करत व त्याचे ग्रहण सुलभ करत. अग्नीन्धनाद्यधिकरण (3.4.25) पादाचा पहिला विषय आटोपते: याच कारणाने — ज्ञान मनुष्याचा सर्वोच्च हेतू साधते म्हणून — यज्ञाग्नी पेटवणे व आश्रमांना आदेशिलेले इतर कर्म ज्ञात्याला आवश्यक नाहीत. सर्वापेक्षाधिकरण (3.4.26–27) कर्मांना त्यांचे खरे कार्य देते: यज्ञ वगैरे आवश्यक आहेत — प्रवासासाठी घोडा आवश्यक असतो तसे — कारण ते मन शुद्ध करतात ज्याला मग ज्ञान प्रकाशित करते. सर्वान्नानुमत्यधिकरण (3.4.28–31) अन्नाचे नियम हाताळते: ज्ञात्याला सर्व अन्न केवळ आणीबाणीतच अनुमत आहे, स्वतः जीव धोक्यात असताना, उषस्ती व हत्तींच्या उष्ट्याप्रमाणे. आश्रमकर्माधिकरण (3.4.32–35) निश्चित करते की प्रत्येक आश्रमाची कर्तव्ये त्या आश्रमातून ज्ञान मिळवणाऱ्यानेही पार पाडावयाची आहेत, आणि विधुराधिकरण (3.4.36–39) आश्रमांबाहेरील लोकांपर्यंत — विधवा, परिस्थितीने उपनयन नसलेले — जप, उपवास वगैरेंद्वारे पात्रता विस्तारते, कारण रैक्व व गार्गी यांसारख्यांत ज्ञान दिसले आहे. तद्भूताधिकरण (3.4.40) सर्वोच्च आश्रम एकदा घेतल्यावर त्यातून मागे पडण्यास मनाई करते; अधिकाराधिकरण (3.4.41–42) वामदेवाप्रमाणे, ज्यांचे ज्ञान मागील जन्मातून पकते त्यांना ओळखते. बहिरधिकरण (3.4.43) व स्वाम्यधिकरण (3.4.44–46) यज्ञांचे आचरण ठरवतात — संन्याशाकडून मानसिकपणे, आणि फळातील यजमानाचा स्वतःचा वाटा. सहकार्यन्तरविध्यधिकरण (3.4.47–49) बालभाव व पांडित्य यांशेजारी मौन हे आणखी एक साहाय्यक म्हणून जोडते; अनाविष्काराधिकरण (3.4.50) ज्ञात्याला आपल्या ज्ञानाची जाहिरात न करण्याचा आदेश देते; ऐहिकाधिकरण (3.4.51) कोणताही अडथळा मध्ये न आल्यास याच जन्मात फळाचे वचन देते; आणि मुक्तिफलाधिकरण (3.4.52) अध्याय संपवते: फळ, स्वतः मोक्ष, सर्व ज्ञात्यांसाठी एकच व तेच आहे, श्रेणींविना.</p></div>
+<ul class="themes lang-en"><li>The highest end comes from knowledge alone; works are its auxiliaries, not its partners (3.4.1–17)</li><li>All four orders of life are sanctioned by scripture; renunciation stands among them (3.4.18–20)</li><li>Works purify the mind for knowledge, as the horse serves the journey (3.4.26–27)</li><li>Eligibility reaches beyond the orders — the widowed and unplaced qualify through prayer and fasting (3.4.36–39)</li><li>The fruit comes in this life when obstacles are absent, and release is one, without degrees (3.4.51–52)</li></ul><ul class="themes lang-mr"><li>सर्वोच्च पुरुषार्थ केवळ ज्ञानातून येतो; कर्मे त्याची साहाय्यके आहेत, भागीदार नव्हेत (3.4.1–17)</li><li>जीवनाचे चारही आश्रम श्रुतीने मान्य आहेत; संन्यास त्यांत उभा आहे (3.4.18–20)</li><li>कर्मे ज्ञानासाठी मन शुद्ध करतात, घोडा प्रवासाची सेवा करतो तशी (3.4.26–27)</li><li>पात्रता आश्रमांच्या पलीकडे पोहोचते — विधवा व स्थान नसलेले जप व उपवासाने पात्र होतात (3.4.36–39)</li><li>अडथळे नसताना फळ याच जन्मात येते, आणि मोक्ष एकच आहे, श्रेणींविना (3.4.51–52)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="lang-en">Form in this pāda</span><span class="lang-mr"><br>या पादातील रूप</span></h2><ul><li><a href="sutra-426.html"><span class="bl-en lang-en">Form · sūtra (prose aphorism) · 52 sūtras</span><span class="bl-mr lang-mr">रचनाप्रकार · सूत्र (गद्य सूत्रवाक्य) · 52 सूत्रे</span></a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Brahma Sūtra →</span><span class="bl-mr lang-mr">ब्रह्मसूत्रातील सर्व छंद →</span></a></p></div>
+<form class="goto" data-pat="sutra-{k}.html" data-min="426" data-max="477"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">sūtra</span><span class="bl-mr lang-mr">सूत्र</span> <input name="k" type="number" min="426" max="477" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Sūtras</span><span class="bl-mr lang-mr">सूत्रे</span></h2>
+<h3 class="adhik-head">puruṣārthādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.1–3.4.17</span><span class="bl-mr lang-mr">· सूत्रे 3.4.1–3.4.17</span></span></h3>
+<a class="verse-link" href="sutra-426.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.1</span><span class="bl-mr lang-mr">सूत्र 3.4.1</span></span>
+  <span><span class="deva verse-first">पुरुषार्थोऽतः शब्दादिति बादरायणः</span></span>
+</a>
+<a class="verse-link" href="sutra-427.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.2</span><span class="bl-mr lang-mr">सूत्र 3.4.2</span></span>
+  <span><span class="deva verse-first">शेषत्वात्पुरुषार्थवादो यथान्येष्विति जैमिनिः</span></span>
+</a>
+<a class="verse-link" href="sutra-428.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.3</span><span class="bl-mr lang-mr">सूत्र 3.4.3</span></span>
+  <span><span class="deva verse-first">आचारदर्शनात्</span></span>
+</a>
+<a class="verse-link" href="sutra-429.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.4</span><span class="bl-mr lang-mr">सूत्र 3.4.4</span></span>
+  <span><span class="deva verse-first">तच्छ्रुतेः</span></span>
+</a>
+<a class="verse-link" href="sutra-430.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.5</span><span class="bl-mr lang-mr">सूत्र 3.4.5</span></span>
+  <span><span class="deva verse-first">समन्वारम्भणात्</span></span>
+</a>
+<a class="verse-link" href="sutra-431.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.6</span><span class="bl-mr lang-mr">सूत्र 3.4.6</span></span>
+  <span><span class="deva verse-first">तद्वतो विधानात्</span></span>
+</a>
+<a class="verse-link" href="sutra-432.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.7</span><span class="bl-mr lang-mr">सूत्र 3.4.7</span></span>
+  <span><span class="deva verse-first">नियमाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-433.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.8</span><span class="bl-mr lang-mr">सूत्र 3.4.8</span></span>
+  <span><span class="deva verse-first">अधिकोपदेशात्तु बादरायणस्यैवं तद्दर्शनात्</span></span>
+</a>
+<a class="verse-link" href="sutra-434.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.9</span><span class="bl-mr lang-mr">सूत्र 3.4.9</span></span>
+  <span><span class="deva verse-first">तुल्यं तु दर्शनम्</span></span>
+</a>
+<a class="verse-link" href="sutra-435.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.10</span><span class="bl-mr lang-mr">सूत्र 3.4.10</span></span>
+  <span><span class="deva verse-first">असार्वत्रिकी</span></span>
+</a>
+<a class="verse-link" href="sutra-436.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.11</span><span class="bl-mr lang-mr">सूत्र 3.4.11</span></span>
+  <span><span class="deva verse-first">विभागः शतवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-437.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.12</span><span class="bl-mr lang-mr">सूत्र 3.4.12</span></span>
+  <span><span class="deva verse-first">अध्ययनमात्रवतः</span></span>
+</a>
+<a class="verse-link" href="sutra-438.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.13</span><span class="bl-mr lang-mr">सूत्र 3.4.13</span></span>
+  <span><span class="deva verse-first">नाविशेषात्</span></span>
+</a>
+<a class="verse-link" href="sutra-439.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.14</span><span class="bl-mr lang-mr">सूत्र 3.4.14</span></span>
+  <span><span class="deva verse-first">स्तुतयेऽनुमतिर्वा</span></span>
+</a>
+<a class="verse-link" href="sutra-440.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.15</span><span class="bl-mr lang-mr">सूत्र 3.4.15</span></span>
+  <span><span class="deva verse-first">कामकारेण चैके</span></span>
+</a>
+<a class="verse-link" href="sutra-441.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.16</span><span class="bl-mr lang-mr">सूत्र 3.4.16</span></span>
+  <span><span class="deva verse-first">उपमर्दं च</span></span>
+</a>
+<a class="verse-link" href="sutra-442.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.17</span><span class="bl-mr lang-mr">सूत्र 3.4.17</span></span>
+  <span><span class="deva verse-first">ऊर्ध्वरेतःसु च शब्दे हि</span></span>
+</a><h3 class="adhik-head">parāmarśādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.18–3.4.20</span><span class="bl-mr lang-mr">· सूत्रे 3.4.18–3.4.20</span></span></h3>
+<a class="verse-link" href="sutra-443.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.18</span><span class="bl-mr lang-mr">सूत्र 3.4.18</span></span>
+  <span><span class="deva verse-first">परामर्शं जैमिनिरचोदना चापवदति हि</span></span>
+</a>
+<a class="verse-link" href="sutra-444.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.19</span><span class="bl-mr lang-mr">सूत्र 3.4.19</span></span>
+  <span><span class="deva verse-first">अनुष्ठेयं बादरायणः साम्यश्रुतेः</span></span>
+</a>
+<a class="verse-link" href="sutra-445.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.20</span><span class="bl-mr lang-mr">सूत्र 3.4.20</span></span>
+  <span><span class="deva verse-first">विधिर्वा धारणवत्</span></span>
+</a><h3 class="adhik-head">stutimātrādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.21–3.4.22</span><span class="bl-mr lang-mr">· सूत्रे 3.4.21–3.4.22</span></span></h3>
+<a class="verse-link" href="sutra-446.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.21</span><span class="bl-mr lang-mr">सूत्र 3.4.21</span></span>
+  <span><span class="deva verse-first">स्तुतिमात्रमुपादानादिति चेन्नापूर्वत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-447.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.22</span><span class="bl-mr lang-mr">सूत्र 3.4.22</span></span>
+  <span><span class="deva verse-first">भावशब्दाच्च</span></span>
+</a><h3 class="adhik-head">pāriplavādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.23–3.4.24</span><span class="bl-mr lang-mr">· सूत्रे 3.4.23–3.4.24</span></span></h3>
+<a class="verse-link" href="sutra-448.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.23</span><span class="bl-mr lang-mr">सूत्र 3.4.23</span></span>
+  <span><span class="deva verse-first">पारिप्लवार्था इति चेन्न विशेषितत्वात्</span></span>
+</a>
+<a class="verse-link" href="sutra-449.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.24</span><span class="bl-mr lang-mr">सूत्र 3.4.24</span></span>
+  <span><span class="deva verse-first">तथा चैकवाक्यतोपबन्धात्</span></span>
+</a><h3 class="adhik-head">agnīndhanādyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.4.25</span><span class="bl-mr lang-mr">· सूत्र 3.4.25</span></span></h3>
+<a class="verse-link" href="sutra-450.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.25</span><span class="bl-mr lang-mr">सूत्र 3.4.25</span></span>
+  <span><span class="deva verse-first">अत एव चाग्नीन्धनाद्यनपेक्षा</span></span>
+</a><h3 class="adhik-head">sarvāpekṣādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.26–3.4.27</span><span class="bl-mr lang-mr">· सूत्रे 3.4.26–3.4.27</span></span></h3>
+<a class="verse-link" href="sutra-451.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.26</span><span class="bl-mr lang-mr">सूत्र 3.4.26</span></span>
+  <span><span class="deva verse-first">सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्</span></span>
+</a>
+<a class="verse-link" href="sutra-452.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.27</span><span class="bl-mr lang-mr">सूत्र 3.4.27</span></span>
+  <span><span class="deva verse-first">शमदमाद्युपेतः स्यात्तथापि तु तद्विधेस्तदङ्गतया तेषामप्यवश्यानुष्ठेयत्वात्</span></span>
+</a><h3 class="adhik-head">sarvānnānumatyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.28–3.4.31</span><span class="bl-mr lang-mr">· सूत्रे 3.4.28–3.4.31</span></span></h3>
+<a class="verse-link" href="sutra-453.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.28</span><span class="bl-mr lang-mr">सूत्र 3.4.28</span></span>
+  <span><span class="deva verse-first">सर्वान्नानुमतिश्च प्राणात्यये तद्दर्शनात्</span></span>
+</a>
+<a class="verse-link" href="sutra-454.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.29</span><span class="bl-mr lang-mr">सूत्र 3.4.29</span></span>
+  <span><span class="deva verse-first">अबाधाच्च</span></span>
+</a>
+<a class="verse-link" href="sutra-455.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.30</span><span class="bl-mr lang-mr">सूत्र 3.4.30</span></span>
+  <span><span class="deva verse-first">अपि च स्मर्यते</span></span>
+</a>
+<a class="verse-link" href="sutra-456.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.31</span><span class="bl-mr lang-mr">सूत्र 3.4.31</span></span>
+  <span><span class="deva verse-first">शब्दश्चातोऽकामकारे</span></span>
+</a><h3 class="adhik-head">āśramakarmādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.32–3.4.35</span><span class="bl-mr lang-mr">· सूत्रे 3.4.32–3.4.35</span></span></h3>
+<a class="verse-link" href="sutra-457.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.32</span><span class="bl-mr lang-mr">सूत्र 3.4.32</span></span>
+  <span><span class="deva verse-first">विहितत्वाच्चाश्रमकर्मापि</span></span>
+</a>
+<a class="verse-link" href="sutra-458.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.33</span><span class="bl-mr lang-mr">सूत्र 3.4.33</span></span>
+  <span><span class="deva verse-first">सहकारित्वेन च</span></span>
+</a>
+<a class="verse-link" href="sutra-459.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.34</span><span class="bl-mr lang-mr">सूत्र 3.4.34</span></span>
+  <span><span class="deva verse-first">सर्वथापि त एवोभयलिङ्गात्</span></span>
+</a>
+<a class="verse-link" href="sutra-460.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.35</span><span class="bl-mr lang-mr">सूत्र 3.4.35</span></span>
+  <span><span class="deva verse-first">अनभिभवं च दर्शयति</span></span>
+</a><h3 class="adhik-head">vidhurādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.36–3.4.39</span><span class="bl-mr lang-mr">· सूत्रे 3.4.36–3.4.39</span></span></h3>
+<a class="verse-link" href="sutra-461.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.36</span><span class="bl-mr lang-mr">सूत्र 3.4.36</span></span>
+  <span><span class="deva verse-first">अन्तरा चापि तु तद्दृष्टेः</span></span>
+</a>
+<a class="verse-link" href="sutra-462.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.37</span><span class="bl-mr lang-mr">सूत्र 3.4.37</span></span>
+  <span><span class="deva verse-first">अपि च स्मर्यते</span></span>
+</a>
+<a class="verse-link" href="sutra-463.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.38</span><span class="bl-mr lang-mr">सूत्र 3.4.38</span></span>
+  <span><span class="deva verse-first">विशेषानुग्रहश्च</span></span>
+</a>
+<a class="verse-link" href="sutra-464.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.39</span><span class="bl-mr lang-mr">सूत्र 3.4.39</span></span>
+  <span><span class="deva verse-first">अतस्त्वितरज्ज्यायो लिङ्गाच्च</span></span>
+</a><h3 class="adhik-head">tadbhūtādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.4.40</span><span class="bl-mr lang-mr">· सूत्र 3.4.40</span></span></h3>
+<a class="verse-link" href="sutra-465.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.40</span><span class="bl-mr lang-mr">सूत्र 3.4.40</span></span>
+  <span><span class="deva verse-first">तद्भूतस्य तु नातद्भावो जैमिनेरपि नियमात्तद्रूपाभावेभ्यः</span></span>
+</a><h3 class="adhik-head">adhikārādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.41–3.4.42</span><span class="bl-mr lang-mr">· सूत्रे 3.4.41–3.4.42</span></span></h3>
+<a class="verse-link" href="sutra-466.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.41</span><span class="bl-mr lang-mr">सूत्र 3.4.41</span></span>
+  <span><span class="deva verse-first">न चाधिकारिकमपि पतनानुमानात्तदयोगात्</span></span>
+</a>
+<a class="verse-link" href="sutra-467.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.42</span><span class="bl-mr lang-mr">सूत्र 3.4.42</span></span>
+  <span><span class="deva verse-first">उपपूर्वमपि त्वेके भावमशनवत्तदुक्तम्</span></span>
+</a><h3 class="adhik-head">bahiradhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.4.43</span><span class="bl-mr lang-mr">· सूत्र 3.4.43</span></span></h3>
+<a class="verse-link" href="sutra-468.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.43</span><span class="bl-mr lang-mr">सूत्र 3.4.43</span></span>
+  <span><span class="deva verse-first">बहिस्तूभयथापि स्मृतेराचाराच्च</span></span>
+</a><h3 class="adhik-head">svāmyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.44–3.4.46</span><span class="bl-mr lang-mr">· सूत्रे 3.4.44–3.4.46</span></span></h3>
+<a class="verse-link" href="sutra-469.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.44</span><span class="bl-mr lang-mr">सूत्र 3.4.44</span></span>
+  <span><span class="deva verse-first">स्वामिनः फलश्रुतेरित्यात्रेयः</span></span>
+</a>
+<a class="verse-link" href="sutra-470.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.45</span><span class="bl-mr lang-mr">सूत्र 3.4.45</span></span>
+  <span><span class="deva verse-first">आर्त्विज्यमित्यौडुलोमिस्तस्मै हि परिक्रीयते</span></span>
+</a>
+<a class="verse-link" href="sutra-471.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.46</span><span class="bl-mr lang-mr">सूत्र 3.4.46</span></span>
+  <span><span class="deva verse-first">श्रुतेश्च</span></span>
+</a><h3 class="adhik-head">sahakāryantaravidhyadhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtras 3.4.47–3.4.49</span><span class="bl-mr lang-mr">· सूत्रे 3.4.47–3.4.49</span></span></h3>
+<a class="verse-link" href="sutra-472.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.47</span><span class="bl-mr lang-mr">सूत्र 3.4.47</span></span>
+  <span><span class="deva verse-first">सहकार्यन्तरविधिः पक्षेण तृतीयं तद्वतो विध्यादिवत्</span></span>
+</a>
+<a class="verse-link" href="sutra-473.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.48</span><span class="bl-mr lang-mr">सूत्र 3.4.48</span></span>
+  <span><span class="deva verse-first">कृत्स्नभावात्तु गृहिणोपसंहारः</span></span>
+</a>
+<a class="verse-link" href="sutra-474.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.49</span><span class="bl-mr lang-mr">सूत्र 3.4.49</span></span>
+  <span><span class="deva verse-first">मौनवदितरेषामप्युपदेशात्</span></span>
+</a><h3 class="adhik-head">anāviṣkārādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.4.50</span><span class="bl-mr lang-mr">· सूत्र 3.4.50</span></span></h3>
+<a class="verse-link" href="sutra-475.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.50</span><span class="bl-mr lang-mr">सूत्र 3.4.50</span></span>
+  <span><span class="deva verse-first">अनाविष्कुर्वन्नन्वयात्</span></span>
+</a><h3 class="adhik-head">aihikādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.4.51</span><span class="bl-mr lang-mr">· सूत्र 3.4.51</span></span></h3>
+<a class="verse-link" href="sutra-476.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.51</span><span class="bl-mr lang-mr">सूत्र 3.4.51</span></span>
+  <span><span class="deva verse-first">ऐहिकमप्यप्रस्तुतप्रतिबन्धे तद्दर्शनात्</span></span>
+</a><h3 class="adhik-head">muktiphalādhikaraṇam <span class="rng"><span class="bl-en lang-en">· Sūtra 3.4.52</span><span class="bl-mr lang-mr">· सूत्र 3.4.52</span></span></h3>
+<a class="verse-link" href="sutra-477.html">
+  <span class="verse-num"><span class="bl-en lang-en">Sūtra 3.4.52</span><span class="bl-mr lang-mr">सूत्र 3.4.52</span></span>
+  <span><span class="deva verse-first">एवं मुक्तिफलानियमस्तदवस्थावधृतेस्तदवस्थावधृतेः</span></span>
+</a>
+<div class="pagenav"><a href="../pada-11/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous pāda</span><span class="bl-mr lang-mr">← मागील पाद</span></div><div><span class="bl-en lang-en">Pāda 3.3 — Gathering the Meditations: One Knowledge Across the Śākhās, and the Qualities to Be Combined</span><span class="bl-mr lang-mr">पाद 3.3 — उपासनांचा समन्वय: शाखाशाखांतील एकच विद्या आणि गुणांचा उपसंहार</span></div></a><a class="next" href="../pada-13/index.html"><div class="lbl"><span class="bl-en lang-en">Next pāda →</span><span class="bl-mr lang-mr">पुढील पाद →</span></div><div><span class="bl-en lang-en">Pāda 4.1 — The Fruit While Living: The Repetition of Meditation and the Burning of Karma</span><span class="bl-mr lang-mr">पाद 4.1 — जिवंतपणीचे फळ: उपासनेची आवृत्ती आणि कर्मांचा क्षय</span></div></a></div>
+
+<div class="jayjay end deva">॥ अथातो ब्रह्मजिज्ञासा ॥</div>
+<div class="footer"><span class="bl-en lang-en">Brahma Sūtra Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ब्रह्मसूत्र अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'brahmasutra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
